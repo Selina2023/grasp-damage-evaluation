@@ -13,7 +13,7 @@ python -m pip install -r requirements.txt
 python reproduce.py
 ```
 
-The command verifies archived artifact hashes, checks the 24/16 parent-recording split, refits all predeclared learners using training-only grouped cross-validation, reevaluates the 320 held-out and 128 gain-shift executions, rebuilds whole-parent bootstrap intervals, runs a numerical model audit, and builds four numerical paper figures. It compares 288 reported model/metric entries against the archived analysis with absolute tolerance `1e-7`. Outputs go to `outputs/reanalysis/` and `outputs/figures/`; archived results remain untouched. Expect roughly 1–3 minutes on a recent Apple Silicon laptop. Cross-platform linear algebra differences may affect the last digits. The figure builder uses Arial when installed and falls back to Matplotlib's bundled DejaVu Sans.
+The command verifies archived artifact hashes, checks the 24/16 parent-recording split, refits all predeclared learners using training-only grouped cross-validation, reevaluates the 320 held-out and 128 gain-shift executions, rebuilds whole-parent bootstrap intervals, runs a numerical model audit, and builds four numerical paper figures. It compares 288 reported model/metric entries and all numeric fields in the paired intervals, calibration, per-condition results, and sensitivity analyses against the archived analysis with absolute tolerance `1e-7`. Outputs go to `outputs/reanalysis/` and `outputs/figures/`; archived results remain untouched. Expect roughly 1–3 minutes on a recent Apple Silicon laptop. Cross-platform linear algebra differences may affect the last digits. The figure builder uses Arial when installed and falls back to Matplotlib's bundled DejaVu Sans.
 
 `outputs/reanalysis/REPRODUCTION_CHECK.json` is written only after all checks pass. This verifies analysis from compact derived features. It does **not** independently recreate those features from raw simulation. Full raw-trace integrity checks were performed for the original campaign and are archived in `overnight_2026-12-03/validation.json`.
 
@@ -78,3 +78,7 @@ The predeclared protocol contains all features and comparisons. `GRIP` comprises
 ## Access and licensing
 
 The submission repository is private. A URL alone does not give course staff access; the owner must grant the intended reviewers access or choose a different visibility before submission. No invitations are sent by this code. Study code has not been assigned an open-source license. External dependency licenses and dataset licensing gaps are documented in `DATA_AND_LICENSES.md`; upstream assets and demonstrations are not redistributed.
+
+## Validation record
+
+`provenance/RELEASE_CHECK.json` records the remote-checkout analysis check and a two-execution physics smoke test. The smoke test reused previously downloaded, checksum-pinned external inputs; it is not a claim that the multi-gigabyte download path or all 928 physics runs were rerun during packaging. On the tested host, NumPy/BLAS emitted matrix-product warnings in some linear-model operations. The numerical audit independently checks finite coefficients and predictions against explicit contractions and a separate Ridge least-squares solution. The reported refit matched archived metrics exactly; failures of these checks should be investigated rather than ignored.
