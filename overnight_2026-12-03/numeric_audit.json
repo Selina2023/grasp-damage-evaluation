@@ -1,0 +1,125 @@
+{
+  "scope": "Reported NumPy/BLAS warning audit; verifies actual arrays without suppressing invalid values. No model changes.",
+  "groups": {
+    "command": {
+      "severity": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 0.0,
+        "max_abs_coefficient": 6.72947682749473,
+        "coefficient_vs_augmented_lstsq_max_error": 2.1316282072803006e-14
+      },
+      "classification": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 0.0,
+        "max_abs_coefficient": 2.0260966287440154,
+        "scaled_objective_gradient_max_abs": 3.947537839373664e-05,
+        "n_iterations": 7
+      }
+    },
+    "command_assigned": {
+      "severity": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 1.7763568394002505e-15,
+        "max_abs_coefficient": 6.72947682749473,
+        "coefficient_vs_augmented_lstsq_max_error": 2.1316282072803006e-14
+      },
+      "classification": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 4.163336342344337e-17,
+        "max_abs_coefficient": 2.0410664937380627,
+        "scaled_objective_gradient_max_abs": 5.7974875892578366e-06,
+        "n_iterations": 7
+      }
+    },
+    "command_gripper": {
+      "severity": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 5.329070518200751e-15,
+        "max_abs_coefficient": 8.328083471251,
+        "coefficient_vs_augmented_lstsq_max_error": 1.6013856907193258e-12
+      },
+      "classification": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 2.220446049250313e-16,
+        "max_abs_coefficient": 2.230368918156019,
+        "scaled_objective_gradient_max_abs": 6.0142825188366776e-05,
+        "n_iterations": 12
+      }
+    },
+    "command_arm": {
+      "severity": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 7.105427357601002e-15,
+        "max_abs_coefficient": 10.912167860129603,
+        "coefficient_vs_augmented_lstsq_max_error": 1.680433570072637e-12
+      },
+      "classification": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 2.220446049250313e-16,
+        "max_abs_coefficient": 2.6709830023310484,
+        "scaled_objective_gradient_max_abs": 7.004437886401326e-05,
+        "n_iterations": 14
+      }
+    },
+    "command_arm_gripper": {
+      "severity": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 7.105427357601002e-15,
+        "max_abs_coefficient": 7.981385774138233,
+        "coefficient_vs_augmented_lstsq_max_error": 7.756462139241194e-12
+      },
+      "classification": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 2.220446049250313e-16,
+        "max_abs_coefficient": 2.3146413444481633,
+        "scaled_objective_gradient_max_abs": 5.355492861913644e-05,
+        "n_iterations": 20
+      }
+    },
+    "command_alignment": {
+      "severity": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 3.552713678800501e-15,
+        "max_abs_coefficient": 6.72947682749473,
+        "coefficient_vs_augmented_lstsq_max_error": 2.930988785010413e-14
+      },
+      "classification": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 2.220446049250313e-16,
+        "max_abs_coefficient": 2.601118686431714,
+        "scaled_objective_gradient_max_abs": 1.1812697622999117e-05,
+        "n_iterations": 8
+      }
+    },
+    "command_alignment_gripper": {
+      "severity": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 7.105427357601002e-15,
+        "max_abs_coefficient": 8.27278833219357,
+        "coefficient_vs_augmented_lstsq_max_error": 9.14823772291129e-13
+      },
+      "classification": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 2.220446049250313e-16,
+        "max_abs_coefficient": 2.169205731187842,
+        "scaled_objective_gradient_max_abs": 8.21964553317317e-05,
+        "n_iterations": 15
+      }
+    },
+    "command_assigned_gripper": {
+      "severity": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 3.552713678800501e-15,
+        "max_abs_coefficient": 6.665023291267147,
+        "coefficient_vs_augmented_lstsq_max_error": 9.485745522397337e-13
+      },
+      "classification": {
+        "finite": true,
+        "prediction_vs_explicit_contraction_max_error": 2.220446049250313e-16,
+        "max_abs_coefficient": 2.2858641474289647,
+        "scaled_objective_gradient_max_abs": 7.569450087182832e-05,
+        "n_iterations": 12
+      }
+    }
+  }
+}

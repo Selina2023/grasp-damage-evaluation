@@ -1,0 +1,8 @@
+{
+  "phase_rows": 504,
+  "unique_runs": 168,
+  "starts": 24,
+  "finite_predictions": true,
+  "independent_augmented_least_squares_max_difference": 2.2737367544323206e-13,
+  "damage_formula_error": 0
+}

@@ -1,0 +1,290 @@
+{
+  "command": {
+    "severity": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 6.412771778628413
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 6.412771778628413
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 6.412771778628413
+        }
+      ],
+      "selected_leaf": 1
+    },
+    "classification": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 0.4889064946523981
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 0.4889064946523981
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 0.4889064946523981
+        }
+      ],
+      "selected_leaf": 1
+    }
+  },
+  "command_assigned": {
+    "severity": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 6.239267438780501
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 6.239267438780501
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 6.239267438780501
+        }
+      ],
+      "selected_leaf": 1
+    },
+    "classification": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 0.5349045482449822
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 0.5349045482449822
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 0.5349045482449822
+        }
+      ],
+      "selected_leaf": 1
+    }
+  },
+  "command_gripper": {
+    "severity": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 5.371747740997059
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 5.172951234800933
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 5.51693871002773
+        }
+      ],
+      "selected_leaf": 4
+    },
+    "classification": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 0.5168904353710032
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 0.2779296687948205
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 0.2928550933870279
+        }
+      ],
+      "selected_leaf": 4
+    }
+  },
+  "command_arm": {
+    "severity": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 6.1557369788686405
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 5.825608672377975
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 6.1688922618517665
+        }
+      ],
+      "selected_leaf": 4
+    },
+    "classification": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 0.6650759894175278
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 0.4904722568000295
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 0.4816191028651928
+        }
+      ],
+      "selected_leaf": 12
+    }
+  },
+  "command_arm_gripper": {
+    "severity": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 5.264521686953969
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 5.03182887908654
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 5.412528409360356
+        }
+      ],
+      "selected_leaf": 4
+    },
+    "classification": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 0.3982580390903474
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 0.2774476019647553
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 0.29767753593076945
+        }
+      ],
+      "selected_leaf": 4
+    }
+  },
+  "command_alignment": {
+    "severity": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 6.3368274795510295
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 6.254671617090662
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 6.354082162787103
+        }
+      ],
+      "selected_leaf": 4
+    },
+    "classification": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 0.8055247409894866
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 0.5280440394512477
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 0.3986116926989568
+        }
+      ],
+      "selected_leaf": 12
+    }
+  },
+  "command_alignment_gripper": {
+    "severity": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 5.6433555120887435
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 5.490908859843999
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 5.764083288347103
+        }
+      ],
+      "selected_leaf": 4
+    },
+    "classification": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 0.40667110641958737
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 0.32394079094155853
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 0.30201100319877694
+        }
+      ],
+      "selected_leaf": 12
+    }
+  },
+  "command_assigned_gripper": {
+    "severity": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 5.2128147914149885
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 5.051977949836547
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 5.368745422149823
+        }
+      ],
+      "selected_leaf": 4
+    },
+    "classification": {
+      "trials": [
+        {
+          "min_samples_leaf": 1,
+          "cv_score": 0.4434849025589031
+        },
+        {
+          "min_samples_leaf": 4,
+          "cv_score": 0.30236918087638087
+        },
+        {
+          "min_samples_leaf": 12,
+          "cv_score": 0.29341106506010484
+        }
+      ],
+      "selected_leaf": 12
+    }
+  }
+}

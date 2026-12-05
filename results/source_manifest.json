@@ -1,0 +1,16 @@
+{
+  "dataset_revision": "c0ec29395fdcf898de2aed8dc0b3e786dc2a37d3",
+  "oopsieverse_commit": "a739f99",
+  "robosuite_commit": "aaa8b9b",
+  "robocasa_commit": "97a4060",
+  "mujoco_version": "3.3.1",
+  "dataset_base_url": "https://huggingface.co/datasets/ut-robin-lab/oopsieverse-demos",
+  "asset_mirror": "https://huggingface.co/datasets/robocasa/robocasa-assets",
+  "archive_hashes": {
+    "robosuite.tar.gz": "4fa72a07e8b31e109af5d034c66f85985cff13a14a1637bef183a7e88cb77363",
+    "robocasa.tar.gz": "d3e2061d2a1732b5ac6fa981a43c3b71e5471350415fb3c4fba68f62c70ef99f",
+    "oopsieverse.tar.gz": "e56a9f6ffccd24964538be2e914ca2d3433f1863cb973d8f2aee27fb8d0f7c7d",
+    "objaverse.zip": "66a7eebef3bac855301964d35d905fc2cb44d691f007f97af08d96e83db5cc08",
+    "fixtures.zip": "e7bb86e9e0ef130de78200a0a7465dfb0161ed3956c65d8b3f36bdff3746c7a8"
+  }
+}

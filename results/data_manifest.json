@@ -1,0 +1,10 @@
+{
+  "pick_egg_all.hdf5": {
+    "bytes": 116682150,
+    "sha256": "05fa688a60accd462c8996a72b6a525cb910d928c1da0a052abdfaf6e654612c"
+  },
+  "pick_egg_with_feedback.hdf5": {
+    "bytes": 68447413,
+    "sha256": "cebf3adb728a51e461ed9faa99c30398642a2d481718fe75d3e8e0698c8cd7b0"
+  }
+}

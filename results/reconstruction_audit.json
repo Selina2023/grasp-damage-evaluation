@@ -1,0 +1,125 @@
+{
+  "runtime_s": 3.810797929763794,
+  "episodes": [
+    {
+      "episode": "demo_0",
+      "frames": 182,
+      "egg_position_max_error_m": 0.0004710910129821629,
+      "impact_mean_abs_error": 0.008985137062060873,
+      "qs_mean_abs_error": 2.8788997255856876,
+      "qs_max_abs_error": 15.997919300085357,
+      "logged_peak_qs": 26.461527598886292,
+      "restored_peak_qs": 36.447676464284875
+    },
+    {
+      "episode": "demo_5",
+      "frames": 163,
+      "egg_position_max_error_m": 0.0003650632938738939,
+      "impact_mean_abs_error": 0.007813342933559512,
+      "qs_mean_abs_error": 2.8529819050389533,
+      "qs_max_abs_error": 17.178260484338104,
+      "logged_peak_qs": 97.48346337052683,
+      "restored_peak_qs": 96.28171254248232
+    },
+    {
+      "episode": "demo_10",
+      "frames": 126,
+      "egg_position_max_error_m": 0.00035334210258421866,
+      "impact_mean_abs_error": 0.007162985950481155,
+      "qs_mean_abs_error": 3.1078553320993887,
+      "qs_max_abs_error": 19.426812378745836,
+      "logged_peak_qs": 46.966233160247,
+      "restored_peak_qs": 52.414711189594705
+    },
+    {
+      "episode": "demo_15",
+      "frames": 137,
+      "egg_position_max_error_m": 0.000513033626366857,
+      "impact_mean_abs_error": 0.009905074433134998,
+      "qs_mean_abs_error": 3.4991162470256243,
+      "qs_max_abs_error": 21.622302062208362,
+      "logged_peak_qs": 66.85561906877412,
+      "restored_peak_qs": 71.22750580888356
+    },
+    {
+      "episode": "demo_20",
+      "frames": 190,
+      "egg_position_max_error_m": 0.00035981295190972166,
+      "impact_mean_abs_error": 0.00533769889377211,
+      "qs_mean_abs_error": 3.2663569548851465,
+      "qs_max_abs_error": 16.50820515654504,
+      "logged_peak_qs": 24.496424611667425,
+      "restored_peak_qs": 36.068249519052316
+    },
+    {
+      "episode": "demo_25",
+      "frames": 160,
+      "egg_position_max_error_m": 0.00033578656871672364,
+      "impact_mean_abs_error": 0.010052299950400584,
+      "qs_mean_abs_error": 3.344592771061624,
+      "qs_max_abs_error": 17.543909403436444,
+      "logged_peak_qs": 29.05316860226985,
+      "restored_peak_qs": 34.669986345455555
+    },
+    {
+      "episode": "demo_30",
+      "frames": 344,
+      "egg_position_max_error_m": 0.00031433182724770106,
+      "impact_mean_abs_error": 0.008577124557680544,
+      "qs_mean_abs_error": 1.561433182430203,
+      "qs_max_abs_error": 16.57148557594445,
+      "logged_peak_qs": 3.1172559819232157,
+      "restored_peak_qs": 19.43889409385136
+    },
+    {
+      "episode": "demo_35",
+      "frames": 269,
+      "egg_position_max_error_m": 0.0005051848987835385,
+      "impact_mean_abs_error": 0.0036308320357040617,
+      "qs_mean_abs_error": 2.597964916759885,
+      "qs_max_abs_error": 18.992772629171483,
+      "logged_peak_qs": 9.001995540048684,
+      "restored_peak_qs": 26.408846934259735
+    },
+    {
+      "episode": "demo_40",
+      "frames": 221,
+      "egg_position_max_error_m": 0.0004424424554414375,
+      "impact_mean_abs_error": 0.008838304598087281,
+      "qs_mean_abs_error": 1.8502761291982335,
+      "qs_max_abs_error": 16.87287004016199,
+      "logged_peak_qs": 12.023828422004783,
+      "restored_peak_qs": 28.49121724975005
+    },
+    {
+      "episode": "demo_45",
+      "frames": 409,
+      "egg_position_max_error_m": 0.00030602396019151516,
+      "impact_mean_abs_error": 0.01004378800538384,
+      "qs_mean_abs_error": 1.4337652437349644,
+      "qs_max_abs_error": 23.07235137310284,
+      "logged_peak_qs": 9.780481166963733,
+      "restored_peak_qs": 32.41827758263816
+    },
+    {
+      "episode": "demo_50",
+      "frames": 244,
+      "egg_position_max_error_m": 0.00040285238894878766,
+      "impact_mean_abs_error": 0.0027657038781399774,
+      "qs_mean_abs_error": 2.7249900489604526,
+      "qs_max_abs_error": 19.76387537425603,
+      "logged_peak_qs": 12.657235146081646,
+      "restored_peak_qs": 27.41250589780007
+    },
+    {
+      "episode": "demo_55",
+      "frames": 215,
+      "egg_position_max_error_m": 0.0003696027588001098,
+      "impact_mean_abs_error": 0.00626528632011498,
+      "qs_mean_abs_error": 2.911104887652428,
+      "qs_max_abs_error": 19.178377962193316,
+      "logged_peak_qs": 15.86904425215773,
+      "restored_peak_qs": 25.576826908094244
+    }
+  ]
+}

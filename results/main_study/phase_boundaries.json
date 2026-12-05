@@ -1,0 +1,842 @@
+[
+  {
+    "episode": "demo_0",
+    "start": 13,
+    "closure": 115,
+    "lift": 176,
+    "end": 181,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 100.0,
+      "lift": 0.0,
+      "execution": 100.0
+    }
+  },
+  {
+    "episode": "demo_1",
+    "start": 12,
+    "closure": 85,
+    "lift": 128,
+    "end": 133,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 100.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 100.0
+    }
+  },
+  {
+    "episode": "demo_2",
+    "start": 2,
+    "closure": 97,
+    "lift": 158,
+    "end": 163,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 100.0,
+      "lift": 0.0,
+      "execution": 100.0
+    }
+  },
+  {
+    "episode": "demo_3",
+    "start": 9,
+    "closure": 63,
+    "lift": 110,
+    "end": 114,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 100.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 100.0
+    }
+  },
+  {
+    "episode": "demo_4",
+    "start": 1,
+    "closure": 96,
+    "lift": 142,
+    "end": 146,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 17.847434997558594,
+      "grasp": 10.475654602050781,
+      "lift": 0.23862457275390625,
+      "execution": 28.56171417236328
+    }
+  },
+  {
+    "episode": "demo_5",
+    "start": 8,
+    "closure": 112,
+    "lift": 156,
+    "end": 162,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 100.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 100.0
+    }
+  },
+  {
+    "episode": "demo_6",
+    "start": 8,
+    "closure": 101,
+    "lift": 148,
+    "end": 152,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 61.2063102722168,
+      "grasp": 17.038330078125,
+      "lift": 0.0,
+      "execution": 78.2446403503418
+    }
+  },
+  {
+    "episode": "demo_7",
+    "start": 8,
+    "closure": 92,
+    "lift": 134,
+    "end": 138,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 12.284683227539062,
+      "grasp": 6.1454010009765625,
+      "lift": 0.0,
+      "execution": 18.430084228515625
+    }
+  },
+  {
+    "episode": "demo_8",
+    "start": 6,
+    "closure": 90,
+    "lift": 152,
+    "end": 159,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 100.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 100.0
+    }
+  },
+  {
+    "episode": "demo_9",
+    "start": 9,
+    "closure": 161,
+    "lift": 204,
+    "end": 208,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_10",
+    "start": 9,
+    "closure": 72,
+    "lift": 119,
+    "end": 125,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 83.71384239196777,
+      "grasp": 8.470122337341309,
+      "lift": 0.0,
+      "execution": 92.18396472930908
+    }
+  },
+  {
+    "episode": "demo_11",
+    "start": 7,
+    "closure": 91,
+    "lift": 133,
+    "end": 140,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 100.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 100.0
+    }
+  },
+  {
+    "episode": "demo_12",
+    "start": 8,
+    "closure": 92,
+    "lift": 136,
+    "end": 145,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 28.536415100097656,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 28.536415100097656
+    }
+  },
+  {
+    "episode": "demo_13",
+    "start": 9,
+    "closure": 133,
+    "lift": 193,
+    "end": 206,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_14",
+    "start": 8,
+    "closure": 78,
+    "lift": 122,
+    "end": 126,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 73.44016456604004,
+      "grasp": 9.81541633605957,
+      "lift": 0.0,
+      "execution": 83.25558090209961
+    }
+  },
+  {
+    "episode": "demo_15",
+    "start": 8,
+    "closure": 86,
+    "lift": 132,
+    "end": 136,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 100.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 100.0
+    }
+  },
+  {
+    "episode": "demo_16",
+    "start": 2,
+    "closure": 91,
+    "lift": 138,
+    "end": 142,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 12.148780822753906,
+      "grasp": 23.434844970703125,
+      "lift": 6.693531036376953,
+      "execution": 42.277156829833984
+    }
+  },
+  {
+    "episode": "demo_17",
+    "start": 12,
+    "closure": 90,
+    "lift": 137,
+    "end": 140,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 43.92387771606445,
+      "grasp": 16.875083923339844,
+      "lift": 0.15172195434570312,
+      "execution": 60.95068359375
+    }
+  },
+  {
+    "episode": "demo_18",
+    "start": 8,
+    "closure": 86,
+    "lift": 130,
+    "end": 134,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 100.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 100.0
+    }
+  },
+  {
+    "episode": "demo_19",
+    "start": 8,
+    "closure": 93,
+    "lift": 136,
+    "end": 142,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 100.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 100.0
+    }
+  },
+  {
+    "episode": "demo_20",
+    "start": 10,
+    "closure": 107,
+    "lift": 183,
+    "end": 189,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 100.0,
+      "lift": 0.0,
+      "execution": 100.0
+    }
+  },
+  {
+    "episode": "demo_21",
+    "start": 6,
+    "closure": 97,
+    "lift": 149,
+    "end": 154,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 57.72553253173828,
+      "lift": 18.880294799804688,
+      "execution": 76.60582733154297
+    }
+  },
+  {
+    "episode": "demo_22",
+    "start": 1,
+    "closure": 148,
+    "lift": 191,
+    "end": 197,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 41.679893493652344,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 41.679893493652344
+    }
+  },
+  {
+    "episode": "demo_23",
+    "start": 1,
+    "closure": 136,
+    "lift": 186,
+    "end": 194,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 59.64620590209961,
+      "grasp": 7.693141937255859,
+      "lift": 0.0,
+      "execution": 67.33934783935547
+    }
+  },
+  {
+    "episode": "demo_24",
+    "start": 8,
+    "closure": 101,
+    "lift": 152,
+    "end": 157,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 14.052818298339844,
+      "lift": 0.18329620361328125,
+      "execution": 14.236114501953125
+    }
+  },
+  {
+    "episode": "demo_25",
+    "start": 13,
+    "closure": 100,
+    "lift": 153,
+    "end": 159,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 16.56269073486328,
+      "grasp": 48.828880310058594,
+      "lift": 8.429830551147461,
+      "execution": 73.82140159606934
+    }
+  },
+  {
+    "episode": "demo_26",
+    "start": 14,
+    "closure": 114,
+    "lift": 169,
+    "end": 174,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 3.1344833374023438,
+      "grasp": 83.6360273361206,
+      "lift": 13.22948932647705,
+      "execution": 100.0
+    }
+  },
+  {
+    "episode": "demo_27",
+    "start": 10,
+    "closure": 107,
+    "lift": 149,
+    "end": 154,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 59.622100830078125,
+      "grasp": 3.9562339782714844,
+      "lift": 0.0,
+      "execution": 63.57833480834961
+    }
+  },
+  {
+    "episode": "demo_28",
+    "start": 8,
+    "closure": 93,
+    "lift": 186,
+    "end": 192,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_29",
+    "start": 1,
+    "closure": 142,
+    "lift": 205,
+    "end": 211,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_30",
+    "start": 119,
+    "closure": 264,
+    "lift": 335,
+    "end": 343,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_31",
+    "start": 62,
+    "closure": 167,
+    "lift": 241,
+    "end": 246,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_32",
+    "start": 67,
+    "closure": 178,
+    "lift": 399,
+    "end": 406,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 4.325920104980469,
+      "lift": 0.0,
+      "execution": 4.325920104980469
+    }
+  },
+  {
+    "episode": "demo_33",
+    "start": 10,
+    "closure": 185,
+    "lift": 272,
+    "end": 277,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_34",
+    "start": 8,
+    "closure": 148,
+    "lift": 236,
+    "end": 240,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_35",
+    "start": 9,
+    "closure": 194,
+    "lift": 264,
+    "end": 268,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.6374130249023438,
+      "lift": 0.0,
+      "execution": 0.6374130249023438
+    }
+  },
+  {
+    "episode": "demo_36",
+    "start": 1,
+    "closure": 171,
+    "lift": 225,
+    "end": 230,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_37",
+    "start": 1,
+    "closure": 172,
+    "lift": 219,
+    "end": 224,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 4.025642395019531,
+      "grasp": 6.501014709472656,
+      "lift": 0.0,
+      "execution": 10.526657104492188
+    }
+  },
+  {
+    "episode": "demo_38",
+    "start": 15,
+    "closure": 170,
+    "lift": 235,
+    "end": 243,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_39",
+    "start": 1,
+    "closure": 167,
+    "lift": 220,
+    "end": 225,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_40",
+    "start": 1,
+    "closure": 167,
+    "lift": 216,
+    "end": 220,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 2.0033187866210938,
+      "lift": 0.0,
+      "execution": 2.0033187866210938
+    }
+  },
+  {
+    "episode": "demo_41",
+    "start": 3,
+    "closure": 168,
+    "lift": 214,
+    "end": 218,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_42",
+    "start": 5,
+    "closure": 134,
+    "lift": 179,
+    "end": 184,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 2.046112060546875,
+      "lift": 0.0,
+      "execution": 2.046112060546875
+    }
+  },
+  {
+    "episode": "demo_43",
+    "start": 1,
+    "closure": 204,
+    "lift": 251,
+    "end": 255,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_44",
+    "start": 8,
+    "closure": 191,
+    "lift": 266,
+    "end": 272,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_45",
+    "start": 1,
+    "closure": 349,
+    "lift": 397,
+    "end": 408,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_46",
+    "start": 12,
+    "closure": 203,
+    "lift": 248,
+    "end": 252,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 16.061363220214844,
+      "lift": 0.169647216796875,
+      "execution": 16.23101043701172
+    }
+  },
+  {
+    "episode": "demo_47",
+    "start": 1,
+    "closure": 187,
+    "lift": 241,
+    "end": 245,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 1.2800750732421875,
+      "lift": 0.0,
+      "execution": 1.2800750732421875
+    }
+  },
+  {
+    "episode": "demo_48",
+    "start": 8,
+    "closure": 113,
+    "lift": 167,
+    "end": 173,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_49",
+    "start": 1,
+    "closure": 126,
+    "lift": 175,
+    "end": 179,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 28.192611694335938,
+      "grasp": 22.48346710205078,
+      "lift": 0.0,
+      "execution": 50.67607879638672
+    }
+  },
+  {
+    "episode": "demo_50",
+    "start": 10,
+    "closure": 166,
+    "lift": 237,
+    "end": 243,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_51",
+    "start": 9,
+    "closure": 134,
+    "lift": 303,
+    "end": 312,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_52",
+    "start": 2,
+    "closure": 174,
+    "lift": 236,
+    "end": 242,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 54.87009048461914,
+      "lift": 16.092342376708984,
+      "execution": 70.96243286132812
+    }
+  },
+  {
+    "episode": "demo_53",
+    "start": 10,
+    "closure": 181,
+    "lift": 336,
+    "end": 345,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_54",
+    "start": 1,
+    "closure": 174,
+    "lift": 265,
+    "end": 278,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_55",
+    "start": 1,
+    "closure": 155,
+    "lift": 209,
+    "end": 214,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 1.2674102783203125,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 1.2674102783203125
+    }
+  },
+  {
+    "episode": "demo_56",
+    "start": 11,
+    "closure": 174,
+    "lift": 258,
+    "end": 264,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_57",
+    "start": 1,
+    "closure": 121,
+    "lift": 223,
+    "end": 231,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_58",
+    "start": 7,
+    "closure": 156,
+    "lift": 249,
+    "end": 262,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 0.0,
+      "grasp": 0.0,
+      "lift": 0.0,
+      "execution": 0.0
+    }
+  },
+  {
+    "episode": "demo_59",
+    "start": 1,
+    "closure": 218,
+    "lift": 300,
+    "end": 305,
+    "loss_before_start": 0.0,
+    "phase_losses": {
+      "approach": 21.933311462402344,
+      "grasp": 1.5317153930664062,
+      "lift": 0.0,
+      "execution": 23.46502685546875
+    }
+  }
+]

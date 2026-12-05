@@ -1,0 +1,55 @@
+{
+  "episode": "demo_0",
+  "source": "Recorded qpos/qvel re-rendered in reduced scene; stored health annotation, not simulated fracture.",
+  "visual_changes": "Egg recolored gold and robot blue-gray for contrast, fixed camera and lighting only; scene dynamics unchanged.",
+  "frames": [
+    {
+      "stage": "approach",
+      "frame": 75,
+      "time_s": 3.75,
+      "health": 100.0,
+      "egg_xyz": [
+        1.8236442804336548,
+        -2.1555707454681396,
+        0.9462723731994629
+      ],
+      "eef_xyz": [
+        1.826785922050476,
+        -2.1621315479278564,
+        1.0130550861358643
+      ]
+    },
+    {
+      "stage": "grasp",
+      "frame": 155,
+      "time_s": 7.75,
+      "health": 100.0,
+      "egg_xyz": [
+        1.8252389430999756,
+        -2.155346393585205,
+        0.946306586265564
+      ],
+      "eef_xyz": [
+        1.8256667852401733,
+        -2.1582510471343994,
+        0.9434303045272827
+      ]
+    },
+    {
+      "stage": "lift",
+      "frame": 181,
+      "time_s": 9.05,
+      "health": 0.0,
+      "egg_xyz": [
+        1.8193916082382202,
+        -2.1658120155334473,
+        1.0285485982894897
+      ],
+      "eef_xyz": [
+        1.8193470239639282,
+        -2.168672800064087,
+        1.025816798210144
+      ]
+    }
+  ]
+}

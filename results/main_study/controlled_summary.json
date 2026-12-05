@@ -1,0 +1,5381 @@
+{
+  "runtime_s": 160.2541799545288,
+  "runs": [
+    {
+      "episode": "demo_0",
+      "feedback": false,
+      "start_frame": 88,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.823647968586907,
+        -2.155550324308843,
+        0.9462800530564732
+      ],
+      "initial_eef": [
+        1.8157277501386806,
+        -2.162007460941393,
+        0.9567466610739853
+      ],
+      "initial_aperture": 0.07992933690547943,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_0",
+      "feedback": false,
+      "start_frame": 88,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.823647968586907,
+        -2.155550324308843,
+        0.9462800530564732
+      ],
+      "initial_eef": [
+        1.8157277501386806,
+        -2.162007460941393,
+        0.9567466610739853
+      ],
+      "initial_aperture": 0.07992933690547943,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_0",
+      "feedback": false,
+      "start_frame": 88,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.823647968586907,
+        -2.155550324308843,
+        0.9462800530564732
+      ],
+      "initial_eef": [
+        1.8157277501386806,
+        -2.162007460941393,
+        0.9567466610739853
+      ],
+      "initial_aperture": 0.07992933690547943,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_0",
+      "feedback": false,
+      "start_frame": 88,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.823647968586907,
+        -2.155550324308843,
+        0.9462800530564732
+      ],
+      "initial_eef": [
+        1.8157277501386806,
+        -2.162007460941393,
+        0.9567466610739853
+      ],
+      "initial_aperture": 0.07992933690547943,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_0",
+      "feedback": false,
+      "start_frame": 88,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.823647968586907,
+        -2.155550324308843,
+        0.9462800530564732
+      ],
+      "initial_eef": [
+        1.8157277501386806,
+        -2.162007460941393,
+        0.9567466610739853
+      ],
+      "initial_aperture": 0.07992933690547943,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_0",
+      "feedback": false,
+      "start_frame": 88,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.823647968586907,
+        -2.155550324308843,
+        0.9462800530564732
+      ],
+      "initial_eef": [
+        1.8157277501386806,
+        -2.162007460941393,
+        0.9567466610739853
+      ],
+      "initial_aperture": 0.07992933690547943,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 69.37883802017237,
+        "hold": 30.621161979827633,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_0",
+      "feedback": false,
+      "start_frame": 88,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.823647968586907,
+        -2.155550324308843,
+        0.9462800530564732
+      ],
+      "initial_eef": [
+        1.8157277501386806,
+        -2.162007460941393,
+        0.9567466610739853
+      ],
+      "initial_aperture": 0.07992933690547943,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_3",
+      "feedback": false,
+      "start_frame": 48,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7626917228597094,
+        -2.155467496872994,
+        0.9463426118596827
+      ],
+      "initial_eef": [
+        1.770862525961689,
+        -2.156933955839821,
+        0.9567841015866463
+      ],
+      "initial_aperture": 0.07961750775575638,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_3",
+      "feedback": false,
+      "start_frame": 48,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7626917228597094,
+        -2.155467496872994,
+        0.9463426118596827
+      ],
+      "initial_eef": [
+        1.770862525961689,
+        -2.156933955839821,
+        0.9567841015866463
+      ],
+      "initial_aperture": 0.07961750775575638,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_3",
+      "feedback": false,
+      "start_frame": 48,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7626917228597094,
+        -2.155467496872994,
+        0.9463426118596827
+      ],
+      "initial_eef": [
+        1.770862525961689,
+        -2.156933955839821,
+        0.9567841015866463
+      ],
+      "initial_aperture": 0.07961750775575638,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_3",
+      "feedback": false,
+      "start_frame": 48,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7626917228597094,
+        -2.155467496872994,
+        0.9463426118596827
+      ],
+      "initial_eef": [
+        1.770862525961689,
+        -2.156933955839821,
+        0.9567841015866463
+      ],
+      "initial_aperture": 0.07961750775575638,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_3",
+      "feedback": false,
+      "start_frame": 48,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7626917228597094,
+        -2.155467496872994,
+        0.9463426118596827
+      ],
+      "initial_eef": [
+        1.770862525961689,
+        -2.156933955839821,
+        0.9567841015866463
+      ],
+      "initial_aperture": 0.07961750775575638,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_3",
+      "feedback": false,
+      "start_frame": 48,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7626917228597094,
+        -2.155467496872994,
+        0.9463426118596827
+      ],
+      "initial_eef": [
+        1.770862525961689,
+        -2.156933955839821,
+        0.9567841015866463
+      ],
+      "initial_aperture": 0.07961750775575638,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_3",
+      "feedback": false,
+      "start_frame": 48,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7626917228597094,
+        -2.155467496872994,
+        0.9463426118596827
+      ],
+      "initial_eef": [
+        1.770862525961689,
+        -2.156933955839821,
+        0.9567841015866463
+      ],
+      "initial_aperture": 0.07961750775575638,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_6",
+      "feedback": false,
+      "start_frame": 84,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7725682342680205,
+        -2.142855148426705,
+        0.9462832458105143
+      ],
+      "initial_eef": [
+        1.7720837214305345,
+        -2.130153732897298,
+        0.9540777823702247
+      ],
+      "initial_aperture": 0.07992091774940491,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_6",
+      "feedback": false,
+      "start_frame": 84,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7725682342680205,
+        -2.142855148426705,
+        0.9462832458105143
+      ],
+      "initial_eef": [
+        1.7720837214305345,
+        -2.130153732897298,
+        0.9540777823702247
+      ],
+      "initial_aperture": 0.07992091774940491,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_6",
+      "feedback": false,
+      "start_frame": 84,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7725682342680205,
+        -2.142855148426705,
+        0.9462832458105143
+      ],
+      "initial_eef": [
+        1.7720837214305345,
+        -2.130153732897298,
+        0.9540777823702247
+      ],
+      "initial_aperture": 0.07992091774940491,
+      "loss": 1.2191650258416615,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 1.2191650258416615
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_6",
+      "feedback": false,
+      "start_frame": 84,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7725682342680205,
+        -2.142855148426705,
+        0.9462832458105143
+      ],
+      "initial_eef": [
+        1.7720837214305345,
+        -2.130153732897298,
+        0.9540777823702247
+      ],
+      "initial_aperture": 0.07992091774940491,
+      "loss": 1.2662330733274274,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 1.2662330733274274
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_6",
+      "feedback": false,
+      "start_frame": 84,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7725682342680205,
+        -2.142855148426705,
+        0.9462832458105143
+      ],
+      "initial_eef": [
+        1.7720837214305345,
+        -2.130153732897298,
+        0.9540777823702247
+      ],
+      "initial_aperture": 0.07992091774940491,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_6",
+      "feedback": false,
+      "start_frame": 84,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7725682342680205,
+        -2.142855148426705,
+        0.9462832458105143
+      ],
+      "initial_eef": [
+        1.7720837214305345,
+        -2.130153732897298,
+        0.9540777823702247
+      ],
+      "initial_aperture": 0.07992091774940491,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_6",
+      "feedback": false,
+      "start_frame": 84,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7725682342680205,
+        -2.142855148426705,
+        0.9462832458105143
+      ],
+      "initial_eef": [
+        1.7720837214305345,
+        -2.130153732897298,
+        0.9540777823702247
+      ],
+      "initial_aperture": 0.07992091774940491,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_8",
+      "feedback": false,
+      "start_frame": 71,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732523426111089,
+        -2.1016916009893407,
+        0.9462939083590678
+      ],
+      "initial_eef": [
+        1.765156642474696,
+        -2.0939050767497784,
+        0.9541232733174454
+      ],
+      "initial_aperture": 0.07985848188400269,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_8",
+      "feedback": false,
+      "start_frame": 71,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732523426111089,
+        -2.1016916009893407,
+        0.9462939083590678
+      ],
+      "initial_eef": [
+        1.765156642474696,
+        -2.0939050767497784,
+        0.9541232733174454
+      ],
+      "initial_aperture": 0.07985848188400269,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_8",
+      "feedback": false,
+      "start_frame": 71,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732523426111089,
+        -2.1016916009893407,
+        0.9462939083590678
+      ],
+      "initial_eef": [
+        1.765156642474696,
+        -2.0939050767497784,
+        0.9541232733174454
+      ],
+      "initial_aperture": 0.07985848188400269,
+      "loss": 1.2878293714758087,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 1.2878293714758087
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_8",
+      "feedback": false,
+      "start_frame": 71,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732523426111089,
+        -2.1016916009893407,
+        0.9462939083590678
+      ],
+      "initial_eef": [
+        1.765156642474696,
+        -2.0939050767497784,
+        0.9541232733174454
+      ],
+      "initial_aperture": 0.07985848188400269,
+      "loss": 3.5354024991450785,
+      "alt_loss": 0.5383493574533418,
+      "phase_loss": {
+        "ramp": 0.9695850459210078,
+        "hold": 0.8014920402237351,
+        "lift": 1.7643254130003356
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_8",
+      "feedback": false,
+      "start_frame": 71,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732523426111089,
+        -2.1016916009893407,
+        0.9462939083590678
+      ],
+      "initial_eef": [
+        1.765156642474696,
+        -2.0939050767497784,
+        0.9541232733174454
+      ],
+      "initial_aperture": 0.07985848188400269,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_8",
+      "feedback": false,
+      "start_frame": 71,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732523426111089,
+        -2.1016916009893407,
+        0.9462939083590678
+      ],
+      "initial_eef": [
+        1.765156642474696,
+        -2.0939050767497784,
+        0.9541232733174454
+      ],
+      "initial_aperture": 0.07985848188400269,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_8",
+      "feedback": false,
+      "start_frame": 71,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732523426111089,
+        -2.1016916009893407,
+        0.9462939083590678
+      ],
+      "initial_eef": [
+        1.765156642474696,
+        -2.0939050767497784,
+        0.9541232733174454
+      ],
+      "initial_aperture": 0.07985848188400269,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_11",
+      "feedback": false,
+      "start_frame": 83,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 0.0,
+      "initial_egg": [
+        1.7740566738723074,
+        -2.213082359631205,
+        0.9468167449557213
+      ],
+      "initial_eef": [
+        1.7622609421121385,
+        -2.2061276880581877,
+        0.9456010574981539
+      ],
+      "initial_aperture": 0.07987566292285919,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_11",
+      "feedback": false,
+      "start_frame": 83,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 0.0,
+      "initial_egg": [
+        1.7740566738723074,
+        -2.213082359631205,
+        0.9468167449557213
+      ],
+      "initial_eef": [
+        1.7622609421121385,
+        -2.2061276880581877,
+        0.9456010574981539
+      ],
+      "initial_aperture": 0.07987566292285919,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_11",
+      "feedback": false,
+      "start_frame": 83,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 0.0,
+      "initial_egg": [
+        1.7740566738723074,
+        -2.213082359631205,
+        0.9468167449557213
+      ],
+      "initial_eef": [
+        1.7622609421121385,
+        -2.2061276880581877,
+        0.9456010574981539
+      ],
+      "initial_aperture": 0.07987566292285919,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 3.8711578137830998,
+        "hold": 20.197623480177725,
+        "lift": 75.93121870603918
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_11",
+      "feedback": false,
+      "start_frame": 83,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 0.0,
+      "initial_egg": [
+        1.7740566738723074,
+        -2.213082359631205,
+        0.9468167449557213
+      ],
+      "initial_eef": [
+        1.7622609421121385,
+        -2.2061276880581877,
+        0.9456010574981539
+      ],
+      "initial_aperture": 0.07987566292285919,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 2.8485351085035404,
+        "hold": 32.575155937855214,
+        "lift": 64.57630895364125
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_11",
+      "feedback": false,
+      "start_frame": 83,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 0.0,
+      "initial_egg": [
+        1.7740566738723074,
+        -2.213082359631205,
+        0.9468167449557213
+      ],
+      "initial_eef": [
+        1.7622609421121385,
+        -2.2061276880581877,
+        0.9456010574981539
+      ],
+      "initial_aperture": 0.07987566292285919,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_11",
+      "feedback": false,
+      "start_frame": 83,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 0.0,
+      "initial_egg": [
+        1.7740566738723074,
+        -2.213082359631205,
+        0.9468167449557213
+      ],
+      "initial_eef": [
+        1.7622609421121385,
+        -2.2061276880581877,
+        0.9456010574981539
+      ],
+      "initial_aperture": 0.07987566292285919,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_11",
+      "feedback": false,
+      "start_frame": 83,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 0.0,
+      "initial_egg": [
+        1.7740566738723074,
+        -2.213082359631205,
+        0.9468167449557213
+      ],
+      "initial_eef": [
+        1.7622609421121385,
+        -2.2061276880581877,
+        0.9456010574981539
+      ],
+      "initial_aperture": 0.07987566292285919,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_13",
+      "feedback": false,
+      "start_frame": 98,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7937811899555214,
+        -2.097603624694861,
+        0.9462784566158654
+      ],
+      "initial_eef": [
+        1.7905423599548804,
+        -2.092283284705908,
+        0.9595669791989311
+      ],
+      "initial_aperture": 0.07995708286762238,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_13",
+      "feedback": false,
+      "start_frame": 98,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7937811899555214,
+        -2.097603624694861,
+        0.9462784566158654
+      ],
+      "initial_eef": [
+        1.7905423599548804,
+        -2.092283284705908,
+        0.9595669791989311
+      ],
+      "initial_aperture": 0.07995708286762238,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_13",
+      "feedback": false,
+      "start_frame": 98,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7937811899555214,
+        -2.097603624694861,
+        0.9462784566158654
+      ],
+      "initial_eef": [
+        1.7905423599548804,
+        -2.092283284705908,
+        0.9595669791989311
+      ],
+      "initial_aperture": 0.07995708286762238,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_13",
+      "feedback": false,
+      "start_frame": 98,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7937811899555214,
+        -2.097603624694861,
+        0.9462784566158654
+      ],
+      "initial_eef": [
+        1.7905423599548804,
+        -2.092283284705908,
+        0.9595669791989311
+      ],
+      "initial_aperture": 0.07995708286762238,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_13",
+      "feedback": false,
+      "start_frame": 98,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7937811899555214,
+        -2.097603624694861,
+        0.9462784566158654
+      ],
+      "initial_eef": [
+        1.7905423599548804,
+        -2.092283284705908,
+        0.9595669791989311
+      ],
+      "initial_aperture": 0.07995708286762238,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_13",
+      "feedback": false,
+      "start_frame": 98,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7937811899555214,
+        -2.097603624694861,
+        0.9462784566158654
+      ],
+      "initial_eef": [
+        1.7905423599548804,
+        -2.092283284705908,
+        0.9595669791989311
+      ],
+      "initial_aperture": 0.07995708286762238,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 77.43994579548635,
+        "hold": 22.560054204513648,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_13",
+      "feedback": false,
+      "start_frame": 98,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7937811899555214,
+        -2.097603624694861,
+        0.9462784566158654
+      ],
+      "initial_eef": [
+        1.7905423599548804,
+        -2.092283284705908,
+        0.9595669791989311
+      ],
+      "initial_aperture": 0.07995708286762238,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_16",
+      "feedback": false,
+      "start_frame": 75,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.814900952463714,
+        -2.0980087352627224,
+        0.9462770357929263
+      ],
+      "initial_eef": [
+        1.8100428430021618,
+        -2.0845406305467535,
+        0.9493768076690163
+      ],
+      "initial_aperture": 0.07980424165725708,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_16",
+      "feedback": false,
+      "start_frame": 75,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.814900952463714,
+        -2.0980087352627224,
+        0.9462770357929263
+      ],
+      "initial_eef": [
+        1.8100428430021618,
+        -2.0845406305467535,
+        0.9493768076690163
+      ],
+      "initial_aperture": 0.07980424165725708,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_16",
+      "feedback": false,
+      "start_frame": 75,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.814900952463714,
+        -2.0980087352627224,
+        0.9462770357929263
+      ],
+      "initial_eef": [
+        1.8100428430021618,
+        -2.0845406305467535,
+        0.9493768076690163
+      ],
+      "initial_aperture": 0.07980424165725708,
+      "loss": 0.3769703885685374,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.3769703885685374
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_16",
+      "feedback": false,
+      "start_frame": 75,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.814900952463714,
+        -2.0980087352627224,
+        0.9462770357929263
+      ],
+      "initial_eef": [
+        1.8100428430021618,
+        -2.0845406305467535,
+        0.9493768076690163
+      ],
+      "initial_aperture": 0.07980424165725708,
+      "loss": 0.6783392100090424,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.21830333256465906,
+        "hold": 0.04494113806372013,
+        "lift": 0.4150947393806632
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_16",
+      "feedback": false,
+      "start_frame": 75,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.814900952463714,
+        -2.0980087352627224,
+        0.9462770357929263
+      ],
+      "initial_eef": [
+        1.8100428430021618,
+        -2.0845406305467535,
+        0.9493768076690163
+      ],
+      "initial_aperture": 0.07980424165725708,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_16",
+      "feedback": false,
+      "start_frame": 75,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.814900952463714,
+        -2.0980087352627224,
+        0.9462770357929263
+      ],
+      "initial_eef": [
+        1.8100428430021618,
+        -2.0845406305467535,
+        0.9493768076690163
+      ],
+      "initial_aperture": 0.07980424165725708,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_16",
+      "feedback": false,
+      "start_frame": 75,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.814900952463714,
+        -2.0980087352627224,
+        0.9462770357929263
+      ],
+      "initial_eef": [
+        1.8100428430021618,
+        -2.0845406305467535,
+        0.9493768076690163
+      ],
+      "initial_aperture": 0.07980424165725708,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_18",
+      "feedback": false,
+      "start_frame": 64,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732683272986538,
+        -2.1135019134833826,
+        0.9462770221795885
+      ],
+      "initial_eef": [
+        1.7722075873588692,
+        -2.1064973982959607,
+        0.9557799452867236
+      ],
+      "initial_aperture": 0.07980968058109283,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_18",
+      "feedback": false,
+      "start_frame": 64,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732683272986538,
+        -2.1135019134833826,
+        0.9462770221795885
+      ],
+      "initial_eef": [
+        1.7722075873588692,
+        -2.1064973982959607,
+        0.9557799452867236
+      ],
+      "initial_aperture": 0.07980968058109283,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_18",
+      "feedback": false,
+      "start_frame": 64,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732683272986538,
+        -2.1135019134833826,
+        0.9462770221795885
+      ],
+      "initial_eef": [
+        1.7722075873588692,
+        -2.1064973982959607,
+        0.9557799452867236
+      ],
+      "initial_aperture": 0.07980968058109283,
+      "loss": 0.7558037123005477,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.7558037123005477
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_18",
+      "feedback": false,
+      "start_frame": 64,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732683272986538,
+        -2.1135019134833826,
+        0.9462770221795885
+      ],
+      "initial_eef": [
+        1.7722075873588692,
+        -2.1064973982959607,
+        0.9557799452867236
+      ],
+      "initial_aperture": 0.07980968058109283,
+      "loss": 0.7549098222888944,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.7549098222888944
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_18",
+      "feedback": false,
+      "start_frame": 64,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732683272986538,
+        -2.1135019134833826,
+        0.9462770221795885
+      ],
+      "initial_eef": [
+        1.7722075873588692,
+        -2.1064973982959607,
+        0.9557799452867236
+      ],
+      "initial_aperture": 0.07980968058109283,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_18",
+      "feedback": false,
+      "start_frame": 64,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732683272986538,
+        -2.1135019134833826,
+        0.9462770221795885
+      ],
+      "initial_eef": [
+        1.7722075873588692,
+        -2.1064973982959607,
+        0.9557799452867236
+      ],
+      "initial_aperture": 0.07980968058109283,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_18",
+      "feedback": false,
+      "start_frame": 64,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7732683272986538,
+        -2.1135019134833826,
+        0.9462770221795885
+      ],
+      "initial_eef": [
+        1.7722075873588692,
+        -2.1064973982959607,
+        0.9557799452867236
+      ],
+      "initial_aperture": 0.07980968058109283,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_21",
+      "feedback": false,
+      "start_frame": 70,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.801600486556025,
+        -2.139029518657441,
+        0.9462837862619564
+      ],
+      "initial_eef": [
+        1.8051673459319193,
+        -2.135703968016128,
+        0.9588006516278922
+      ],
+      "initial_aperture": 0.07983312010765076,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_21",
+      "feedback": false,
+      "start_frame": 70,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.801600486556025,
+        -2.139029518657441,
+        0.9462837862619564
+      ],
+      "initial_eef": [
+        1.8051673459319193,
+        -2.135703968016128,
+        0.9588006516278922
+      ],
+      "initial_aperture": 0.07983312010765076,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_21",
+      "feedback": false,
+      "start_frame": 70,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.801600486556025,
+        -2.139029518657441,
+        0.9462837862619564
+      ],
+      "initial_eef": [
+        1.8051673459319193,
+        -2.135703968016128,
+        0.9588006516278922
+      ],
+      "initial_aperture": 0.07983312010765076,
+      "loss": 0.506311657072402,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.506311657072402
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_21",
+      "feedback": false,
+      "start_frame": 70,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.801600486556025,
+        -2.139029518657441,
+        0.9462837862619564
+      ],
+      "initial_eef": [
+        1.8051673459319193,
+        -2.135703968016128,
+        0.9588006516278922
+      ],
+      "initial_aperture": 0.07983312010765076,
+      "loss": 0.4759994741410054,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.4759994741410054
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_21",
+      "feedback": false,
+      "start_frame": 70,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.801600486556025,
+        -2.139029518657441,
+        0.9462837862619564
+      ],
+      "initial_eef": [
+        1.8051673459319193,
+        -2.135703968016128,
+        0.9588006516278922
+      ],
+      "initial_aperture": 0.07983312010765076,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_21",
+      "feedback": false,
+      "start_frame": 70,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.801600486556025,
+        -2.139029518657441,
+        0.9462837862619564
+      ],
+      "initial_eef": [
+        1.8051673459319193,
+        -2.135703968016128,
+        0.9588006516278922
+      ],
+      "initial_aperture": 0.07983312010765076,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_21",
+      "feedback": false,
+      "start_frame": 70,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.801600486556025,
+        -2.139029518657441,
+        0.9462837862619564
+      ],
+      "initial_eef": [
+        1.8051673459319193,
+        -2.135703968016128,
+        0.9588006516278922
+      ],
+      "initial_aperture": 0.07983312010765076,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_23",
+      "feedback": false,
+      "start_frame": 91,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8485025261763015,
+        -2.0984957326672116,
+        0.9462715896197783
+      ],
+      "initial_eef": [
+        1.844816949326221,
+        -2.0867532365834496,
+        0.95425466598724
+      ],
+      "initial_aperture": 0.07989868521690369,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_23",
+      "feedback": false,
+      "start_frame": 91,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8485025261763015,
+        -2.0984957326672116,
+        0.9462715896197783
+      ],
+      "initial_eef": [
+        1.844816949326221,
+        -2.0867532365834496,
+        0.95425466598724
+      ],
+      "initial_aperture": 0.07989868521690369,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_23",
+      "feedback": false,
+      "start_frame": 91,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8485025261763015,
+        -2.0984957326672116,
+        0.9462715896197783
+      ],
+      "initial_eef": [
+        1.844816949326221,
+        -2.0867532365834496,
+        0.95425466598724
+      ],
+      "initial_aperture": 0.07989868521690369,
+      "loss": 0.7040136311943996,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.7040136311943996
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_23",
+      "feedback": false,
+      "start_frame": 91,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8485025261763015,
+        -2.0984957326672116,
+        0.9462715896197783
+      ],
+      "initial_eef": [
+        1.844816949326221,
+        -2.0867532365834496,
+        0.95425466598724
+      ],
+      "initial_aperture": 0.07989868521690369,
+      "loss": 0.6472465972807555,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.6472465972807555
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_23",
+      "feedback": false,
+      "start_frame": 91,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8485025261763015,
+        -2.0984957326672116,
+        0.9462715896197783
+      ],
+      "initial_eef": [
+        1.844816949326221,
+        -2.0867532365834496,
+        0.95425466598724
+      ],
+      "initial_aperture": 0.07989868521690369,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_23",
+      "feedback": false,
+      "start_frame": 91,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8485025261763015,
+        -2.0984957326672116,
+        0.9462715896197783
+      ],
+      "initial_eef": [
+        1.844816949326221,
+        -2.0867532365834496,
+        0.95425466598724
+      ],
+      "initial_aperture": 0.07989868521690369,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 74.93782017831978,
+        "hold": 25.06217982168021,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_23",
+      "feedback": false,
+      "start_frame": 91,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8485025261763015,
+        -2.0984957326672116,
+        0.9462715896197783
+      ],
+      "initial_eef": [
+        1.844816949326221,
+        -2.0867532365834496,
+        0.95425466598724
+      ],
+      "initial_aperture": 0.07989868521690369,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_26",
+      "feedback": false,
+      "start_frame": 93,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.870732688804334,
+        -2.1601221285094896,
+        0.946263688658878
+      ],
+      "initial_eef": [
+        1.8637391389722806,
+        -2.1527832920423915,
+        0.9549234969253284
+      ],
+      "initial_aperture": 0.07994651794433594,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_26",
+      "feedback": false,
+      "start_frame": 93,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.870732688804334,
+        -2.1601221285094896,
+        0.946263688658878
+      ],
+      "initial_eef": [
+        1.8637391389722806,
+        -2.1527832920423915,
+        0.9549234969253284
+      ],
+      "initial_aperture": 0.07994651794433594,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_26",
+      "feedback": false,
+      "start_frame": 93,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.870732688804334,
+        -2.1601221285094896,
+        0.946263688658878
+      ],
+      "initial_eef": [
+        1.8637391389722806,
+        -2.1527832920423915,
+        0.9549234969253284
+      ],
+      "initial_aperture": 0.07994651794433594,
+      "loss": 0.6928067210338469,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.6928067210338469
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_26",
+      "feedback": false,
+      "start_frame": 93,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.870732688804334,
+        -2.1601221285094896,
+        0.946263688658878
+      ],
+      "initial_eef": [
+        1.8637391389722806,
+        -2.1527832920423915,
+        0.9549234969253284
+      ],
+      "initial_aperture": 0.07994651794433594,
+      "loss": 0.7652550730676637,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.7652550730676637
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_26",
+      "feedback": false,
+      "start_frame": 93,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.870732688804334,
+        -2.1601221285094896,
+        0.946263688658878
+      ],
+      "initial_eef": [
+        1.8637391389722806,
+        -2.1527832920423915,
+        0.9549234969253284
+      ],
+      "initial_aperture": 0.07994651794433594,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_26",
+      "feedback": false,
+      "start_frame": 93,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.870732688804334,
+        -2.1601221285094896,
+        0.946263688658878
+      ],
+      "initial_eef": [
+        1.8637391389722806,
+        -2.1527832920423915,
+        0.9549234969253284
+      ],
+      "initial_aperture": 0.07994651794433594,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_26",
+      "feedback": false,
+      "start_frame": 93,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.870732688804334,
+        -2.1601221285094896,
+        0.946263688658878
+      ],
+      "initial_eef": [
+        1.8637391389722806,
+        -2.1527832920423915,
+        0.9549234969253284
+      ],
+      "initial_aperture": 0.07994651794433594,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_29",
+      "feedback": false,
+      "start_frame": 110,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8767977568991978,
+        -2.1429913625138255,
+        0.9462725251894831
+      ],
+      "initial_eef": [
+        1.873339774934335,
+        -2.1342032733365808,
+        0.9555823379160142
+      ],
+      "initial_aperture": 0.07988585531711578,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_29",
+      "feedback": false,
+      "start_frame": 110,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8767977568991978,
+        -2.1429913625138255,
+        0.9462725251894831
+      ],
+      "initial_eef": [
+        1.873339774934335,
+        -2.1342032733365808,
+        0.9555823379160142
+      ],
+      "initial_aperture": 0.07988585531711578,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_29",
+      "feedback": false,
+      "start_frame": 110,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8767977568991978,
+        -2.1429913625138255,
+        0.9462725251894831
+      ],
+      "initial_eef": [
+        1.873339774934335,
+        -2.1342032733365808,
+        0.9555823379160142
+      ],
+      "initial_aperture": 0.07988585531711578,
+      "loss": 0.36381802540437036,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.36381802540437036
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_29",
+      "feedback": false,
+      "start_frame": 110,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8767977568991978,
+        -2.1429913625138255,
+        0.9462725251894831
+      ],
+      "initial_eef": [
+        1.873339774934335,
+        -2.1342032733365808,
+        0.9555823379160142
+      ],
+      "initial_aperture": 0.07988585531711578,
+      "loss": 0.7873466268287501,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.7873466268287501
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_29",
+      "feedback": false,
+      "start_frame": 110,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8767977568991978,
+        -2.1429913625138255,
+        0.9462725251894831
+      ],
+      "initial_eef": [
+        1.873339774934335,
+        -2.1342032733365808,
+        0.9555823379160142
+      ],
+      "initial_aperture": 0.07988585531711578,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_29",
+      "feedback": false,
+      "start_frame": 110,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8767977568991978,
+        -2.1429913625138255,
+        0.9462725251894831
+      ],
+      "initial_eef": [
+        1.873339774934335,
+        -2.1342032733365808,
+        0.9555823379160142
+      ],
+      "initial_aperture": 0.07988585531711578,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_29",
+      "feedback": false,
+      "start_frame": 110,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8767977568991978,
+        -2.1429913625138255,
+        0.9462725251894831
+      ],
+      "initial_eef": [
+        1.873339774934335,
+        -2.1342032733365808,
+        0.9555823379160142
+      ],
+      "initial_aperture": 0.07988585531711578,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_30",
+      "feedback": true,
+      "start_frame": 255,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7765604668597015,
+        -2.125786496332898,
+        0.9462630746189705
+      ],
+      "initial_eef": [
+        1.7716667397994916,
+        -2.1140931933758633,
+        0.953652266354934
+      ],
+      "initial_aperture": 0.0799945667386055,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_30",
+      "feedback": true,
+      "start_frame": 255,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7765604668597015,
+        -2.125786496332898,
+        0.9462630746189705
+      ],
+      "initial_eef": [
+        1.7716667397994916,
+        -2.1140931933758633,
+        0.953652266354934
+      ],
+      "initial_aperture": 0.0799945667386055,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_30",
+      "feedback": true,
+      "start_frame": 255,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7765604668597015,
+        -2.125786496332898,
+        0.9462630746189705
+      ],
+      "initial_eef": [
+        1.7716667397994916,
+        -2.1140931933758633,
+        0.953652266354934
+      ],
+      "initial_aperture": 0.0799945667386055,
+      "loss": 0.7337633110752648,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.7337633110752648
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_30",
+      "feedback": true,
+      "start_frame": 255,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7765604668597015,
+        -2.125786496332898,
+        0.9462630746189705
+      ],
+      "initial_eef": [
+        1.7716667397994916,
+        -2.1140931933758633,
+        0.953652266354934
+      ],
+      "initial_aperture": 0.0799945667386055,
+      "loss": 0.8376716603534504,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.8376716603534504
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_30",
+      "feedback": true,
+      "start_frame": 255,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7765604668597015,
+        -2.125786496332898,
+        0.9462630746189705
+      ],
+      "initial_eef": [
+        1.7716667397994916,
+        -2.1140931933758633,
+        0.953652266354934
+      ],
+      "initial_aperture": 0.0799945667386055,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_30",
+      "feedback": true,
+      "start_frame": 255,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7765604668597015,
+        -2.125786496332898,
+        0.9462630746189705
+      ],
+      "initial_eef": [
+        1.7716667397994916,
+        -2.1140931933758633,
+        0.953652266354934
+      ],
+      "initial_aperture": 0.0799945667386055,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_30",
+      "feedback": true,
+      "start_frame": 255,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7765604668597015,
+        -2.125786496332898,
+        0.9462630746189705
+      ],
+      "initial_eef": [
+        1.7716667397994916,
+        -2.1140931933758633,
+        0.953652266354934
+      ],
+      "initial_aperture": 0.0799945667386055,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_32",
+      "feedback": true,
+      "start_frame": 166,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7845200643410146,
+        -2.096752007750456,
+        0.9462754156476381
+      ],
+      "initial_eef": [
+        1.7786400336571069,
+        -2.0918925027553925,
+        0.9583677587203339
+      ],
+      "initial_aperture": 0.07995922863483429,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_32",
+      "feedback": true,
+      "start_frame": 166,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7845200643410146,
+        -2.096752007750456,
+        0.9462754156476381
+      ],
+      "initial_eef": [
+        1.7786400336571069,
+        -2.0918925027553925,
+        0.9583677587203339
+      ],
+      "initial_aperture": 0.07995922863483429,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_32",
+      "feedback": true,
+      "start_frame": 166,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7845200643410146,
+        -2.096752007750456,
+        0.9462754156476381
+      ],
+      "initial_eef": [
+        1.7786400336571069,
+        -2.0918925027553925,
+        0.9583677587203339
+      ],
+      "initial_aperture": 0.07995922863483429,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_32",
+      "feedback": true,
+      "start_frame": 166,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7845200643410146,
+        -2.096752007750456,
+        0.9462754156476381
+      ],
+      "initial_eef": [
+        1.7786400336571069,
+        -2.0918925027553925,
+        0.9583677587203339
+      ],
+      "initial_aperture": 0.07995922863483429,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_32",
+      "feedback": true,
+      "start_frame": 166,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7845200643410146,
+        -2.096752007750456,
+        0.9462754156476381
+      ],
+      "initial_eef": [
+        1.7786400336571069,
+        -2.0918925027553925,
+        0.9583677587203339
+      ],
+      "initial_aperture": 0.07995922863483429,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_32",
+      "feedback": true,
+      "start_frame": 166,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7845200643410146,
+        -2.096752007750456,
+        0.9462754156476381
+      ],
+      "initial_eef": [
+        1.7786400336571069,
+        -2.0918925027553925,
+        0.9583677587203339
+      ],
+      "initial_aperture": 0.07995922863483429,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_32",
+      "feedback": true,
+      "start_frame": 166,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7845200643410146,
+        -2.096752007750456,
+        0.9462754156476381
+      ],
+      "initial_eef": [
+        1.7786400336571069,
+        -2.0918925027553925,
+        0.9583677587203339
+      ],
+      "initial_aperture": 0.07995922863483429,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_35",
+      "feedback": true,
+      "start_frame": 137,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7546894515684555,
+        -2.125131266835649,
+        0.9463231885435639
+      ],
+      "initial_eef": [
+        1.747572583415974,
+        -2.1198143086141683,
+        0.9581987324045642
+      ],
+      "initial_aperture": 0.07991237938404083,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_35",
+      "feedback": true,
+      "start_frame": 137,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7546894515684555,
+        -2.125131266835649,
+        0.9463231885435639
+      ],
+      "initial_eef": [
+        1.747572583415974,
+        -2.1198143086141683,
+        0.9581987324045642
+      ],
+      "initial_aperture": 0.07991237938404083,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_35",
+      "feedback": true,
+      "start_frame": 137,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7546894515684555,
+        -2.125131266835649,
+        0.9463231885435639
+      ],
+      "initial_eef": [
+        1.747572583415974,
+        -2.1198143086141683,
+        0.9581987324045642
+      ],
+      "initial_aperture": 0.07991237938404083,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_35",
+      "feedback": true,
+      "start_frame": 137,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7546894515684555,
+        -2.125131266835649,
+        0.9463231885435639
+      ],
+      "initial_eef": [
+        1.747572583415974,
+        -2.1198143086141683,
+        0.9581987324045642
+      ],
+      "initial_aperture": 0.07991237938404083,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_35",
+      "feedback": true,
+      "start_frame": 137,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7546894515684555,
+        -2.125131266835649,
+        0.9463231885435639
+      ],
+      "initial_eef": [
+        1.747572583415974,
+        -2.1198143086141683,
+        0.9581987324045642
+      ],
+      "initial_aperture": 0.07991237938404083,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_35",
+      "feedback": true,
+      "start_frame": 137,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7546894515684555,
+        -2.125131266835649,
+        0.9463231885435639
+      ],
+      "initial_eef": [
+        1.747572583415974,
+        -2.1198143086141683,
+        0.9581987324045642
+      ],
+      "initial_aperture": 0.07991237938404083,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_35",
+      "feedback": true,
+      "start_frame": 137,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.7546894515684555,
+        -2.125131266835649,
+        0.9463231885435639
+      ],
+      "initial_eef": [
+        1.747572583415974,
+        -2.1198143086141683,
+        0.9581987324045642
+      ],
+      "initial_aperture": 0.07991237938404083,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_37",
+      "feedback": true,
+      "start_frame": 133,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8258398899732624,
+        -2.2134427014783866,
+        0.9462852080898231
+      ],
+      "initial_eef": [
+        1.820273178967286,
+        -2.2081515954994577,
+        0.9582103668542539
+      ],
+      "initial_aperture": 0.0799776166677475,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_37",
+      "feedback": true,
+      "start_frame": 133,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8258398899732624,
+        -2.2134427014783866,
+        0.9462852080898231
+      ],
+      "initial_eef": [
+        1.820273178967286,
+        -2.2081515954994577,
+        0.9582103668542539
+      ],
+      "initial_aperture": 0.0799776166677475,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_37",
+      "feedback": true,
+      "start_frame": 133,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8258398899732624,
+        -2.2134427014783866,
+        0.9462852080898231
+      ],
+      "initial_eef": [
+        1.820273178967286,
+        -2.2081515954994577,
+        0.9582103668542539
+      ],
+      "initial_aperture": 0.0799776166677475,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_37",
+      "feedback": true,
+      "start_frame": 133,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8258398899732624,
+        -2.2134427014783866,
+        0.9462852080898231
+      ],
+      "initial_eef": [
+        1.820273178967286,
+        -2.2081515954994577,
+        0.9582103668542539
+      ],
+      "initial_aperture": 0.0799776166677475,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_37",
+      "feedback": true,
+      "start_frame": 133,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8258398899732624,
+        -2.2134427014783866,
+        0.9462852080898231
+      ],
+      "initial_eef": [
+        1.820273178967286,
+        -2.2081515954994577,
+        0.9582103668542539
+      ],
+      "initial_aperture": 0.0799776166677475,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_37",
+      "feedback": true,
+      "start_frame": 133,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8258398899732624,
+        -2.2134427014783866,
+        0.9462852080898231
+      ],
+      "initial_eef": [
+        1.820273178967286,
+        -2.2081515954994577,
+        0.9582103668542539
+      ],
+      "initial_aperture": 0.0799776166677475,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_37",
+      "feedback": true,
+      "start_frame": 133,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8258398899732624,
+        -2.2134427014783866,
+        0.9462852080898231
+      ],
+      "initial_eef": [
+        1.820273178967286,
+        -2.2081515954994577,
+        0.9582103668542539
+      ],
+      "initial_aperture": 0.0799776166677475,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_40",
+      "feedback": true,
+      "start_frame": 153,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8374585235296044,
+        -2.208065603448702,
+        0.9462911583115744
+      ],
+      "initial_eef": [
+        1.8291075504766627,
+        -2.203095499631432,
+        0.9565613218322406
+      ],
+      "initial_aperture": 0.07979802042245865,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_40",
+      "feedback": true,
+      "start_frame": 153,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8374585235296044,
+        -2.208065603448702,
+        0.9462911583115744
+      ],
+      "initial_eef": [
+        1.8291075504766627,
+        -2.203095499631432,
+        0.9565613218322406
+      ],
+      "initial_aperture": 0.07979802042245865,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_40",
+      "feedback": true,
+      "start_frame": 153,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8374585235296044,
+        -2.208065603448702,
+        0.9462911583115744
+      ],
+      "initial_eef": [
+        1.8291075504766627,
+        -2.203095499631432,
+        0.9565613218322406
+      ],
+      "initial_aperture": 0.07979802042245865,
+      "loss": 1.438452185569517,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 1.438452185569517
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_40",
+      "feedback": true,
+      "start_frame": 153,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8374585235296044,
+        -2.208065603448702,
+        0.9462911583115744
+      ],
+      "initial_eef": [
+        1.8291075504766627,
+        -2.203095499631432,
+        0.9565613218322406
+      ],
+      "initial_aperture": 0.07979802042245865,
+      "loss": 1.7155829300012186,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 1.7155829300012186
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_40",
+      "feedback": true,
+      "start_frame": 153,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8374585235296044,
+        -2.208065603448702,
+        0.9462911583115744
+      ],
+      "initial_eef": [
+        1.8291075504766627,
+        -2.203095499631432,
+        0.9565613218322406
+      ],
+      "initial_aperture": 0.07979802042245865,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_40",
+      "feedback": true,
+      "start_frame": 153,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8374585235296044,
+        -2.208065603448702,
+        0.9462911583115744
+      ],
+      "initial_eef": [
+        1.8291075504766627,
+        -2.203095499631432,
+        0.9565613218322406
+      ],
+      "initial_aperture": 0.07979802042245865,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 98.55305173871167,
+        "hold": 1.4469482612883198,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_40",
+      "feedback": true,
+      "start_frame": 153,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8374585235296044,
+        -2.208065603448702,
+        0.9462911583115744
+      ],
+      "initial_eef": [
+        1.8291075504766627,
+        -2.203095499631432,
+        0.9565613218322406
+      ],
+      "initial_aperture": 0.07979802042245865,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_43",
+      "feedback": true,
+      "start_frame": 188,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8085584465742819,
+        -2.0904433145251238,
+        0.9462861478674758
+      ],
+      "initial_eef": [
+        1.8031751301432557,
+        -2.0879507761064255,
+        0.9595221814383961
+      ],
+      "initial_aperture": 0.07997122406959534,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_43",
+      "feedback": true,
+      "start_frame": 188,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8085584465742819,
+        -2.0904433145251238,
+        0.9462861478674758
+      ],
+      "initial_eef": [
+        1.8031751301432557,
+        -2.0879507761064255,
+        0.9595221814383961
+      ],
+      "initial_aperture": 0.07997122406959534,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_43",
+      "feedback": true,
+      "start_frame": 188,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8085584465742819,
+        -2.0904433145251238,
+        0.9462861478674758
+      ],
+      "initial_eef": [
+        1.8031751301432557,
+        -2.0879507761064255,
+        0.9595221814383961
+      ],
+      "initial_aperture": 0.07997122406959534,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_43",
+      "feedback": true,
+      "start_frame": 188,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8085584465742819,
+        -2.0904433145251238,
+        0.9462861478674758
+      ],
+      "initial_eef": [
+        1.8031751301432557,
+        -2.0879507761064255,
+        0.9595221814383961
+      ],
+      "initial_aperture": 0.07997122406959534,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_43",
+      "feedback": true,
+      "start_frame": 188,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8085584465742819,
+        -2.0904433145251238,
+        0.9462861478674758
+      ],
+      "initial_eef": [
+        1.8031751301432557,
+        -2.0879507761064255,
+        0.9595221814383961
+      ],
+      "initial_aperture": 0.07997122406959534,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_43",
+      "feedback": true,
+      "start_frame": 188,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8085584465742819,
+        -2.0904433145251238,
+        0.9462861478674758
+      ],
+      "initial_eef": [
+        1.8031751301432557,
+        -2.0879507761064255,
+        0.9595221814383961
+      ],
+      "initial_aperture": 0.07997122406959534,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_43",
+      "feedback": true,
+      "start_frame": 188,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8085584465742819,
+        -2.0904433145251238,
+        0.9462861478674758
+      ],
+      "initial_eef": [
+        1.8031751301432557,
+        -2.0879507761064255,
+        0.9595221814383961
+      ],
+      "initial_aperture": 0.07997122406959534,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_45",
+      "feedback": true,
+      "start_frame": 325,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8429280657165004,
+        -2.1928673430445644,
+        0.946284791342541
+      ],
+      "initial_eef": [
+        1.8416264244259895,
+        -2.188822058776368,
+        0.9578494731476522
+      ],
+      "initial_aperture": 0.079808309674263,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_45",
+      "feedback": true,
+      "start_frame": 325,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8429280657165004,
+        -2.1928673430445644,
+        0.946284791342541
+      ],
+      "initial_eef": [
+        1.8416264244259895,
+        -2.188822058776368,
+        0.9578494731476522
+      ],
+      "initial_aperture": 0.079808309674263,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_45",
+      "feedback": true,
+      "start_frame": 325,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8429280657165004,
+        -2.1928673430445644,
+        0.946284791342541
+      ],
+      "initial_eef": [
+        1.8416264244259895,
+        -2.188822058776368,
+        0.9578494731476522
+      ],
+      "initial_aperture": 0.079808309674263,
+      "loss": 0.7899019380082422,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.7899019380082422
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_45",
+      "feedback": true,
+      "start_frame": 325,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8429280657165004,
+        -2.1928673430445644,
+        0.946284791342541
+      ],
+      "initial_eef": [
+        1.8416264244259895,
+        -2.188822058776368,
+        0.9578494731476522
+      ],
+      "initial_aperture": 0.079808309674263,
+      "loss": 0.8111779953130309,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.8111779953130309
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_45",
+      "feedback": true,
+      "start_frame": 325,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8429280657165004,
+        -2.1928673430445644,
+        0.946284791342541
+      ],
+      "initial_eef": [
+        1.8416264244259895,
+        -2.188822058776368,
+        0.9578494731476522
+      ],
+      "initial_aperture": 0.079808309674263,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_45",
+      "feedback": true,
+      "start_frame": 325,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8429280657165004,
+        -2.1928673430445644,
+        0.946284791342541
+      ],
+      "initial_eef": [
+        1.8416264244259895,
+        -2.188822058776368,
+        0.9578494731476522
+      ],
+      "initial_aperture": 0.079808309674263,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 89.59104102980439,
+        "hold": 10.40895897019562,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_45",
+      "feedback": true,
+      "start_frame": 325,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8429280657165004,
+        -2.1928673430445644,
+        0.946284791342541
+      ],
+      "initial_eef": [
+        1.8416264244259895,
+        -2.188822058776368,
+        0.9578494731476522
+      ],
+      "initial_aperture": 0.079808309674263,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_48",
+      "feedback": true,
+      "start_frame": 101,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8270143753678003,
+        -2.2037452649730085,
+        0.9462739206611104
+      ],
+      "initial_eef": [
+        1.8183168187374639,
+        -2.1934967921335606,
+        0.9522726540228619
+      ],
+      "initial_aperture": 0.07996240258216858,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_48",
+      "feedback": true,
+      "start_frame": 101,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8270143753678003,
+        -2.2037452649730085,
+        0.9462739206611104
+      ],
+      "initial_eef": [
+        1.8183168187374639,
+        -2.1934967921335606,
+        0.9522726540228619
+      ],
+      "initial_aperture": 0.07996240258216858,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_48",
+      "feedback": true,
+      "start_frame": 101,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8270143753678003,
+        -2.2037452649730085,
+        0.9462739206611104
+      ],
+      "initial_eef": [
+        1.8183168187374639,
+        -2.1934967921335606,
+        0.9522726540228619
+      ],
+      "initial_aperture": 0.07996240258216858,
+      "loss": 1.242937507932055,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 1.242937507932055
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_48",
+      "feedback": true,
+      "start_frame": 101,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8270143753678003,
+        -2.2037452649730085,
+        0.9462739206611104
+      ],
+      "initial_eef": [
+        1.8183168187374639,
+        -2.1934967921335606,
+        0.9522726540228619
+      ],
+      "initial_aperture": 0.07996240258216858,
+      "loss": 1.1660728050699447,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 1.1660728050699447
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_48",
+      "feedback": true,
+      "start_frame": 101,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8270143753678003,
+        -2.2037452649730085,
+        0.9462739206611104
+      ],
+      "initial_eef": [
+        1.8183168187374639,
+        -2.1934967921335606,
+        0.9522726540228619
+      ],
+      "initial_aperture": 0.07996240258216858,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_48",
+      "feedback": true,
+      "start_frame": 101,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8270143753678003,
+        -2.2037452649730085,
+        0.9462739206611104
+      ],
+      "initial_eef": [
+        1.8183168187374639,
+        -2.1934967921335606,
+        0.9522726540228619
+      ],
+      "initial_aperture": 0.07996240258216858,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 78.5874516364192,
+        "hold": 21.412548363580797,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_48",
+      "feedback": true,
+      "start_frame": 101,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8270143753678003,
+        -2.2037452649730085,
+        0.9462739206611104
+      ],
+      "initial_eef": [
+        1.8183168187374639,
+        -2.1934967921335606,
+        0.9522726540228619
+      ],
+      "initial_aperture": 0.07996240258216858,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_51",
+      "feedback": true,
+      "start_frame": 107,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.759294204343864,
+        -2.151398739501376,
+        0.9463211343710243
+      ],
+      "initial_eef": [
+        1.7628328100923536,
+        -2.162000201032214,
+        0.9560698730332177
+      ],
+      "initial_aperture": 0.07981608808040619,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_51",
+      "feedback": true,
+      "start_frame": 107,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.759294204343864,
+        -2.151398739501376,
+        0.9463211343710243
+      ],
+      "initial_eef": [
+        1.7628328100923536,
+        -2.162000201032214,
+        0.9560698730332177
+      ],
+      "initial_aperture": 0.07981608808040619,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_51",
+      "feedback": true,
+      "start_frame": 107,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.759294204343864,
+        -2.151398739501376,
+        0.9463211343710243
+      ],
+      "initial_eef": [
+        1.7628328100923536,
+        -2.162000201032214,
+        0.9560698730332177
+      ],
+      "initial_aperture": 0.07981608808040619,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_51",
+      "feedback": true,
+      "start_frame": 107,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.759294204343864,
+        -2.151398739501376,
+        0.9463211343710243
+      ],
+      "initial_eef": [
+        1.7628328100923536,
+        -2.162000201032214,
+        0.9560698730332177
+      ],
+      "initial_aperture": 0.07981608808040619,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_51",
+      "feedback": true,
+      "start_frame": 107,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.759294204343864,
+        -2.151398739501376,
+        0.9463211343710243
+      ],
+      "initial_eef": [
+        1.7628328100923536,
+        -2.162000201032214,
+        0.9560698730332177
+      ],
+      "initial_aperture": 0.07981608808040619,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_51",
+      "feedback": true,
+      "start_frame": 107,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.759294204343864,
+        -2.151398739501376,
+        0.9463211343710243
+      ],
+      "initial_eef": [
+        1.7628328100923536,
+        -2.162000201032214,
+        0.9560698730332177
+      ],
+      "initial_aperture": 0.07981608808040619,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_51",
+      "feedback": true,
+      "start_frame": 107,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.759294204343864,
+        -2.151398739501376,
+        0.9463211343710243
+      ],
+      "initial_eef": [
+        1.7628328100923536,
+        -2.162000201032214,
+        0.9560698730332177
+      ],
+      "initial_aperture": 0.07981608808040619,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_53",
+      "feedback": true,
+      "start_frame": 135,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8442807887439576,
+        -2.1569669139416177,
+        0.9462890448039004
+      ],
+      "initial_eef": [
+        1.841126808757864,
+        -2.147227891959792,
+        0.9565988692907561
+      ],
+      "initial_aperture": 0.07991895079612732,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_53",
+      "feedback": true,
+      "start_frame": 135,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8442807887439576,
+        -2.1569669139416177,
+        0.9462890448039004
+      ],
+      "initial_eef": [
+        1.841126808757864,
+        -2.147227891959792,
+        0.9565988692907561
+      ],
+      "initial_aperture": 0.07991895079612732,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_53",
+      "feedback": true,
+      "start_frame": 135,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8442807887439576,
+        -2.1569669139416177,
+        0.9462890448039004
+      ],
+      "initial_eef": [
+        1.841126808757864,
+        -2.147227891959792,
+        0.9565988692907561
+      ],
+      "initial_aperture": 0.07991895079612732,
+      "loss": 0.01799048100291145,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.01799048100291145
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_53",
+      "feedback": true,
+      "start_frame": 135,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8442807887439576,
+        -2.1569669139416177,
+        0.9462890448039004
+      ],
+      "initial_eef": [
+        1.841126808757864,
+        -2.147227891959792,
+        0.9565988692907561
+      ],
+      "initial_aperture": 0.07991895079612732,
+      "loss": 0.014968026532798717,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.014968026532798717
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_53",
+      "feedback": true,
+      "start_frame": 135,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8442807887439576,
+        -2.1569669139416177,
+        0.9462890448039004
+      ],
+      "initial_eef": [
+        1.841126808757864,
+        -2.147227891959792,
+        0.9565988692907561
+      ],
+      "initial_aperture": 0.07991895079612732,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_53",
+      "feedback": true,
+      "start_frame": 135,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8442807887439576,
+        -2.1569669139416177,
+        0.9462890448039004
+      ],
+      "initial_eef": [
+        1.841126808757864,
+        -2.147227891959792,
+        0.9565988692907561
+      ],
+      "initial_aperture": 0.07991895079612732,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_53",
+      "feedback": true,
+      "start_frame": 135,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.8442807887439576,
+        -2.1569669139416177,
+        0.9462890448039004
+      ],
+      "initial_eef": [
+        1.841126808757864,
+        -2.147227891959792,
+        0.9565988692907561
+      ],
+      "initial_aperture": 0.07991895079612732,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_56",
+      "feedback": true,
+      "start_frame": 136,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.804721181607909,
+        -2.152130159953774,
+        0.9462915259884116
+      ],
+      "initial_eef": [
+        1.7981807623985782,
+        -2.147178547473372,
+        0.9574266611900538
+      ],
+      "initial_aperture": 0.07997946441173553,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_56",
+      "feedback": true,
+      "start_frame": 136,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.804721181607909,
+        -2.152130159953774,
+        0.9462915259884116
+      ],
+      "initial_eef": [
+        1.7981807623985782,
+        -2.147178547473372,
+        0.9574266611900538
+      ],
+      "initial_aperture": 0.07997946441173553,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_56",
+      "feedback": true,
+      "start_frame": 136,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.804721181607909,
+        -2.152130159953774,
+        0.9462915259884116
+      ],
+      "initial_eef": [
+        1.7981807623985782,
+        -2.147178547473372,
+        0.9574266611900538
+      ],
+      "initial_aperture": 0.07997946441173553,
+      "loss": 0.9650310695935076,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.9650310695935076
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_56",
+      "feedback": true,
+      "start_frame": 136,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.804721181607909,
+        -2.152130159953774,
+        0.9462915259884116
+      ],
+      "initial_eef": [
+        1.7981807623985782,
+        -2.147178547473372,
+        0.9574266611900538
+      ],
+      "initial_aperture": 0.07997946441173553,
+      "loss": 0.9882656414232969,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.9882656414232969
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_56",
+      "feedback": true,
+      "start_frame": 136,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.804721181607909,
+        -2.152130159953774,
+        0.9462915259884116
+      ],
+      "initial_eef": [
+        1.7981807623985782,
+        -2.147178547473372,
+        0.9574266611900538
+      ],
+      "initial_aperture": 0.07997946441173553,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_56",
+      "feedback": true,
+      "start_frame": 136,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.804721181607909,
+        -2.152130159953774,
+        0.9462915259884116
+      ],
+      "initial_eef": [
+        1.7981807623985782,
+        -2.147178547473372,
+        0.9574266611900538
+      ],
+      "initial_aperture": 0.07997946441173553,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_56",
+      "feedback": true,
+      "start_frame": 136,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.804721181607909,
+        -2.152130159953774,
+        0.9462915259884116
+      ],
+      "initial_eef": [
+        1.7981807623985782,
+        -2.147178547473372,
+        0.9574266611900538
+      ],
+      "initial_aperture": 0.07997946441173553,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_59",
+      "feedback": true,
+      "start_frame": 118,
+      "condition": "t0.024_r0.010",
+      "target": 0.024,
+      "rate": 0.01,
+      "ramp_steps": 32,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.786095819469741,
+        -2.160182102792462,
+        0.9462956381816241
+      ],
+      "initial_eef": [
+        1.786673792223686,
+        -2.164832038568399,
+        0.9590801979882178
+      ],
+      "initial_aperture": 0.07991799712181091,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_59",
+      "feedback": true,
+      "start_frame": 118,
+      "condition": "t0.024_r0.040",
+      "target": 0.024,
+      "rate": 0.04,
+      "ramp_steps": 8,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.786095819469741,
+        -2.160182102792462,
+        0.9462956381816241
+      ],
+      "initial_eef": [
+        1.786673792223686,
+        -2.164832038568399,
+        0.9590801979882178
+      ],
+      "initial_aperture": 0.07991799712181091,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_59",
+      "feedback": true,
+      "start_frame": 118,
+      "condition": "t0.020_r0.010",
+      "target": 0.02,
+      "rate": 0.01,
+      "ramp_steps": 40,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.786095819469741,
+        -2.160182102792462,
+        0.9462956381816241
+      ],
+      "initial_eef": [
+        1.786673792223686,
+        -2.164832038568399,
+        0.9590801979882178
+      ],
+      "initial_aperture": 0.07991799712181091,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_59",
+      "feedback": true,
+      "start_frame": 118,
+      "condition": "t0.020_r0.040",
+      "target": 0.02,
+      "rate": 0.04,
+      "ramp_steps": 10,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.786095819469741,
+        -2.160182102792462,
+        0.9462956381816241
+      ],
+      "initial_eef": [
+        1.786673792223686,
+        -2.164832038568399,
+        0.9590801979882178
+      ],
+      "initial_aperture": 0.07991799712181091,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0.0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_59",
+      "feedback": true,
+      "start_frame": 118,
+      "condition": "t0.000_r0.010",
+      "target": 0.0,
+      "rate": 0.01,
+      "ramp_steps": 80,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.786095819469741,
+        -2.160182102792462,
+        0.9462956381816241
+      ],
+      "initial_eef": [
+        1.786673792223686,
+        -2.164832038568399,
+        0.9590801979882178
+      ],
+      "initial_aperture": 0.07991799712181091,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_59",
+      "feedback": true,
+      "start_frame": 118,
+      "condition": "t0.000_r0.040",
+      "target": 0.0,
+      "rate": 0.04,
+      "ramp_steps": 20,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.786095819469741,
+        -2.160182102792462,
+        0.9462956381816241
+      ],
+      "initial_eef": [
+        1.786673792223686,
+        -2.164832038568399,
+        0.9590801979882178
+      ],
+      "initial_aperture": 0.07991799712181091,
+      "loss": 100,
+      "alt_loss": 100,
+      "phase_loss": {
+        "ramp": 100.0,
+        "hold": 0,
+        "lift": 0
+      },
+      "benchmark_height_success": true,
+      "lift_success": true,
+      "drop_proxy": false,
+      "finite": true
+    },
+    {
+      "episode": "demo_59",
+      "feedback": true,
+      "start_frame": 118,
+      "condition": "open",
+      "target": 0.04,
+      "rate": null,
+      "ramp_steps": 0,
+      "recorded_start_health": 100.0,
+      "initial_egg": [
+        1.786095819469741,
+        -2.160182102792462,
+        0.9462956381816241
+      ],
+      "initial_eef": [
+        1.786673792223686,
+        -2.164832038568399,
+        0.9590801979882178
+      ],
+      "initial_aperture": 0.07991799712181091,
+      "loss": 0.0,
+      "alt_loss": 0.0,
+      "phase_loss": {
+        "ramp": 0,
+        "hold": 0.0,
+        "lift": 0.0
+      },
+      "benchmark_height_success": false,
+      "lift_success": false,
+      "drop_proxy": false,
+      "finite": true
+    }
+  ]
+}

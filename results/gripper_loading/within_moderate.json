@@ -1,0 +1,64 @@
+{
+  "ramp_hold": {
+    "positive_branches": 3,
+    "positive_starts": [
+      "demo_11",
+      "demo_8"
+    ],
+    "loss_sum": 61.5267938970927,
+    "by_rate": {
+      "0.01": {
+        "jerk": 0.9130434782608695,
+        "gap_mean": 1.0,
+        "qs_peak": 1.0
+      },
+      "0.04": {
+        "jerk": 0.5454545454545454,
+        "gap_mean": 1.0,
+        "qs_peak": 1.0
+      }
+    }
+  },
+  "hold": {
+    "positive_branches": 2,
+    "positive_starts": [
+      "demo_11"
+    ],
+    "loss_sum": 53.619212596320395,
+    "by_rate": {
+      "0.01": {
+        "jerk": 0.5652173913043478,
+        "gap_mean": 1.0,
+        "qs_peak": 1.0
+      },
+      "0.04": {
+        "jerk": 0.34782608695652173,
+        "gap_mean": 1.0,
+        "qs_peak": 1.0
+      }
+    }
+  },
+  "lift": {
+    "positive_branches": 10,
+    "positive_starts": [
+      "demo_11",
+      "demo_40",
+      "demo_48",
+      "demo_6",
+      "demo_8"
+    ],
+    "loss_sum": 164.01247256376274,
+    "by_rate": {
+      "0.01": {
+        "jerk": 0.30526315789473685,
+        "gap_mean": 1.0,
+        "qs_peak": 1.0
+      },
+      "0.04": {
+        "jerk": 0.45263157894736844,
+        "gap_mean": 1.0,
+        "qs_peak": 0.968421052631579
+      }
+    }
+  }
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "episode": "demo_0",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 100.0
+  },
+  {
+    "episode": "demo_1",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 100.0
+  },
+  {
+    "episode": "demo_10",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 92.18396759033203
+  },
+  {
+    "episode": "demo_11",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 100.0
+  },
+  {
+    "episode": "demo_12",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 28.536415100097656
+  },
+  {
+    "episode": "demo_13",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_14",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 83.25558471679688
+  },
+  {
+    "episode": "demo_15",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 100.0
+  },
+  {
+    "episode": "demo_16",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 42.277156829833984
+  },
+  {
+    "episode": "demo_17",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 60.95068359375
+  },
+  {
+    "episode": "demo_18",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 100.0
+  },
+  {
+    "episode": "demo_19",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 100.0
+  },
+  {
+    "episode": "demo_2",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 100.0
+  },
+  {
+    "episode": "demo_20",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 100.0
+  },
+  {
+    "episode": "demo_21",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 76.60582733154297
+  },
+  {
+    "episode": "demo_22",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 41.679893493652344
+  },
+  {
+    "episode": "demo_23",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 67.33934783935547
+  },
+  {
+    "episode": "demo_24",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 14.236114501953125
+  },
+  {
+    "episode": "demo_25",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 73.82140350341797
+  },
+  {
+    "episode": "demo_26",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 100.0
+  },
+  {
+    "episode": "demo_27",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 63.57833480834961
+  },
+  {
+    "episode": "demo_28",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_29",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_3",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 100.0
+  },
+  {
+    "episode": "demo_30",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_31",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_32",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 4.325920104980469
+  },
+  {
+    "episode": "demo_33",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_34",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_35",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.6374130249023438
+  },
+  {
+    "episode": "demo_36",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_37",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 10.526657104492188
+  },
+  {
+    "episode": "demo_38",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_39",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_4",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 28.56171417236328
+  },
+  {
+    "episode": "demo_40",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 2.0033187866210938
+  },
+  {
+    "episode": "demo_41",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_42",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 2.046112060546875
+  },
+  {
+    "episode": "demo_43",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_44",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_45",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_46",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 16.23101043701172
+  },
+  {
+    "episode": "demo_47",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 1.2800750732421875
+  },
+  {
+    "episode": "demo_48",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_49",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 50.67607879638672
+  },
+  {
+    "episode": "demo_5",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 100.0
+  },
+  {
+    "episode": "demo_50",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_51",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_52",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 70.96243286132812
+  },
+  {
+    "episode": "demo_53",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_54",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_55",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 1.2674102783203125
+  },
+  {
+    "episode": "demo_56",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_57",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_58",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  },
+  {
+    "episode": "demo_59",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 23.46502685546875
+  },
+  {
+    "episode": "demo_6",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 78.24464416503906
+  },
+  {
+    "episode": "demo_7",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 18.430084228515625
+  },
+  {
+    "episode": "demo_8",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 100.0
+  },
+  {
+    "episode": "demo_9",
+    "surface_z": 0.92,
+    "final_success_height_predicate": true,
+    "ever_success_height_predicate": true,
+    "loss": 0.0
+  }
+]

@@ -1,0 +1,181 @@
+{
+  "status": "frozen before new campaign outcomes; pilot numerical checks only on two old starts",
+  "created_utc": "2026-12-04T07:30:21Z",
+  "hard_deadline_utc": "2026-12-04T17:19:00Z",
+  "training_cohort": "all 24 main_study selected starts",
+  "test_cohort": "all 16 geometry-eligible starts unused by main, validation or pilots (6 no-feedback,10 feedback)",
+  "commands": [
+    [
+      0.018,
+      0.01
+    ],
+    [
+      0.018,
+      0.04
+    ],
+    [
+      0.02,
+      0.01
+    ],
+    [
+      0.02,
+      0.04
+    ]
+  ],
+  "offsets_world_m": [
+    [
+      0,
+      0
+    ],
+    [
+      0.003,
+      0
+    ],
+    [
+      -0.003,
+      0
+    ],
+    [
+      0,
+      0.003
+    ],
+    [
+      0,
+      -0.003
+    ]
+  ],
+  "primary_count": 800,
+  "secondary_gains": [
+    0.5,
+    2.0
+  ],
+  "secondary_scope": "16 test starts x 4 commands x 2 gains, centered object;128 runs",
+  "initialization": "Restore recorded state and refresh controller. Translate egg free joint in world x/y only before settling. Hold arm with fully-open gripper for0.5s. Record poses and contact depths before/after settling. Refresh controller goals after settling, reset evaluator caches and egg health100, then start scoring. No teleporting during scoring.",
+  "schedule": "Rate-limited close to per-finger target, 1s hold,2s upward 8cm command. Success sustained5cm rise final0.25s.",
+  "controller_gain": "Multiply gripper actuator gainprm[:,0] and biasprm[:,1] by the same factor, retaining force limits and equilibrium aperture. Arm gains unchanged.",
+  "primary_outcome": "ramp+hold loss, binary>=1 and continuous health loss",
+  "secondary_outcome": "hold and lift phase loss, total loss, sustained lift",
+  "features": {
+    "command": [
+      "target",
+      "rate"
+    ],
+    "assigned_geometry": [
+      "offset_x",
+      "offset_y"
+    ],
+    "initial_alignment": [
+      "initial_rel_x",
+      "initial_rel_y",
+      "initial_rel_z"
+    ],
+    "arm": [
+      "jerk",
+      "acceleration",
+      "speed",
+      "distance",
+      "duration"
+    ],
+    "gripper": [
+      "aperture_min",
+      "gap_mean",
+      "gap_integral",
+      "closing"
+    ]
+  },
+  "ranking": "Fixed larger-more-damage raw gap_mean, P95 jerk and negative target; AUC pooled and within command/offset, no direction tuning",
+  "models": "Command-cell mean/probability plus matched Ridge/LogisticRegression(alpha1/C1) and ExtraTrees models for all explicit feature_groups. Initial alignment is post-settling egg center minus EEF center in world coordinates. Orientation is logged but not included in predictors. ExtraTrees256 trees,max_features1.0,min_samples_leaf in[1,4,12],random_state2831204,n_jobs1. Select leaf by6-fold training-start-grouped CV separately for regression MAE and classification logloss. Same search budget for every input group. Ridge/Logistic fixed regularization,training-only scaling. Fit only training cohort, clip severity0..100. Test outcomes never select models. Primary learner-family comparison is ExtraTrees; report fixed linear family separately. No loading diagnostics in predictors.",
+  "uncertainty": "2000 paired bootstraps of whole test starting records, all variants retained together. Conditional on fitted model. Report uninformative cell AUC as undefined. Per-start paired errors for severity and classification logloss; per-condition counts. No early-warning claim.",
+  "retention": "Retain all planned outcomes, including failures and saturated health. Numerical failures recorded; do not replace favorable cases. Pre/post-settle geometry audit reported, no filtering by damage.",
+  "images": "Save render-ready MuJoCo states at restored approach,post-settle,closure end,hold end,lift end with camera and health metadata. Actual simulator renders only.",
+  "pilot": "demo_0 and demo_30 numerical checks, all five offsets with18mm/40mm/s and zero-offset repeatability. Pilot discarded from new train/test campaign. Do not select conditions using pilot damage.",
+  "feature_groups": {
+    "command": [
+      "target",
+      "rate"
+    ],
+    "command_assigned": [
+      "target",
+      "rate",
+      "offset_x",
+      "offset_y"
+    ],
+    "command_gripper": [
+      "target",
+      "rate",
+      "aperture_min",
+      "gap_mean",
+      "gap_integral",
+      "closing"
+    ],
+    "command_arm": [
+      "target",
+      "rate",
+      "jerk",
+      "acceleration",
+      "speed",
+      "distance",
+      "duration"
+    ],
+    "command_arm_gripper": [
+      "target",
+      "rate",
+      "jerk",
+      "acceleration",
+      "speed",
+      "distance",
+      "duration",
+      "aperture_min",
+      "gap_mean",
+      "gap_integral",
+      "closing"
+    ],
+    "command_alignment": [
+      "target",
+      "rate",
+      "initial_rel_x",
+      "initial_rel_y",
+      "initial_rel_z"
+    ],
+    "command_alignment_gripper": [
+      "target",
+      "rate",
+      "initial_rel_x",
+      "initial_rel_y",
+      "initial_rel_z",
+      "aperture_min",
+      "gap_mean",
+      "gap_integral",
+      "closing"
+    ],
+    "command_assigned_gripper": [
+      "target",
+      "rate",
+      "offset_x",
+      "offset_y",
+      "aperture_min",
+      "gap_mean",
+      "gap_integral",
+      "closing"
+    ]
+  },
+  "primary_paired_comparisons": [
+    [
+      "command",
+      "command_gripper"
+    ],
+    [
+      "command_arm",
+      "command_arm_gripper"
+    ],
+    [
+      "command_alignment",
+      "command_alignment_gripper"
+    ],
+    [
+      "command_assigned",
+      "command_assigned_gripper"
+    ]
+  ],
+  "frozen_utc": "2026-12-04T07:46:13.694584+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "runs": 96,
+  "starts": 12,
+  "feedback_groups": [
+    6,
+    6
+  ],
+  "matched_initial_geometry": true,
+  "finite_traces": true,
+  "health_accounting": true,
+  "protocol_hash_unchanged": true,
+  "independent_pairwise_auc_error": 0.0,
+  "no_old_controlled_starts": true
+}

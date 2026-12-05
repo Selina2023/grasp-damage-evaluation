@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-12-04T07:46:13.694584+00:00",
+  "protocol_sha256": "81394999e2f4f976fabcfdabbe562f33d3aae646050a2457aa91a897351a8ffa",
+  "manifest_sha256": "9bcd2f4224539b7c59c7c8957265e9eb105f269b20c47b480e6072d4a5261ddd",
+  "runner_sha256": "91f88e2dc61cd8a341f6b2c402b0d566938e97f56dc577524a8418c8bd5bf318",
+  "pilot_status": "16/16 finite; zero-offset repeats exact; gains and equilibrium-preserving bias verified; no new cohort scoring yet"
+}

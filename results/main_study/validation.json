@@ -1,0 +1,11 @@
+{
+  "runs": 168,
+  "matched_starts": 24,
+  "phase_boundary_episodes": 60,
+  "reviewed_trace_panels": 20,
+  "protocol_hash_matches": true,
+  "identical_initial_geometry_within_start": true,
+  "fixed_hold_and_lift_durations": true,
+  "finite_state_traces": true,
+  "health_accounting_consistent": true
+}

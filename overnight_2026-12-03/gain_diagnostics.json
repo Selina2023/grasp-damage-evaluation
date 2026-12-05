@@ -1,0 +1,78 @@
+{
+  "analysis_status": "Descriptive follow-up of predeclared controller-response experiment; no models fitted or selected.",
+  "gains": {
+    "0.5": {
+      "n": 64,
+      "mean_phase_loss": 0.0,
+      "mean_gap_mm": 12.490162322582744,
+      "median_gap_mm": 12.002184174302831,
+      "mean_qs_peak": 8.22934854644794,
+      "predicted_mean_damage_probability": 0.6069955112638012,
+      "observed_damage_fraction": 0.0,
+      "initial_alignment_shift_vs_gain1_median_mm": 8.061403203708363e-06,
+      "initial_alignment_shift_vs_gain1_max_mm": 0.04747182537591733
+    },
+    "1.0": {
+      "n": 64,
+      "mean_phase_loss": 6.772741279088835,
+      "mean_gap_mm": 10.583945425191255,
+      "median_gap_mm": 10.081168249660253,
+      "mean_qs_peak": 15.03976968465351,
+      "predicted_mean_damage_probability": 0.46337293745725006,
+      "observed_damage_fraction": 0.4375,
+      "initial_alignment_shift_vs_gain1_median_mm": 0.0,
+      "initial_alignment_shift_vs_gain1_max_mm": 0.0
+    },
+    "2.0": {
+      "n": 64,
+      "mean_phase_loss": 95.19382156742802,
+      "mean_gap_mm": 9.377168188862996,
+      "median_gap_mm": 8.934317937094303,
+      "mean_qs_peak": 28.452847469349084,
+      "predicted_mean_damage_probability": 0.3793278815117263,
+      "observed_damage_fraction": 1.0,
+      "initial_alignment_shift_vs_gain1_median_mm": 1.2087927759560343e-05,
+      "initial_alignment_shift_vs_gain1_max_mm": 0.13061650592827498
+    }
+  },
+  "matched_conditions": {
+    "n_conditions": 64,
+    "n_parent_starts": 16,
+    "gap_strictly_decreases_with_gain": 64,
+    "qs_peak_strictly_increases_with_gain": 64
+  },
+  "paired_error_increase_vs_gain1": {
+    "0.5": {
+      "mae": {
+        "increase": 4.822500657512508,
+        "conditional_16_start_ci95": [
+          3.4486139387314694,
+          6.273205159730715
+        ]
+      },
+      "logloss": {
+        "increase": 1.1000376215663783,
+        "conditional_16_start_ci95": [
+          0.941197010970866,
+          1.2298658243641771
+        ]
+      }
+    },
+    "2.0": {
+      "mae": {
+        "increase": 83.20358253135907,
+        "conditional_16_start_ci95": [
+          77.82733265117122,
+          88.28865498966756
+        ]
+      },
+      "logloss": {
+        "increase": 4.218312580909307,
+        "conditional_16_start_ci95": [
+          3.298813951214878,
+          5.163457871077094
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+Claim verdict for the final paper
+
+Supported within this simulated task and controller:
+1. Successful lifting does not imply zero modeled damage. All320 held-out primary runs lift;223 incur full-run damage. Health is an annotation, not simulated fracture dynamics.
+2. Measured gripper-state features improve retrospective prediction beyond the commanded grasp for a matched, training-selected nonlinear learner. MAE improves6.229→5.171 and logloss0.278→0.183, with paired16-start intervals excluding zero. The matched arm/proximity and initial-alignment comparisons also improve. Say “conditional predictive value for the tested estimator,” not “information proved independent of all context.”
+3. A useful multifeature predictor does not validate mean aperture discrepancy as a portable scalar damage score. Raw gap AUC0.732 trails command tightness0.924, while a command+GRIP classifier reaches0.982. Phase and command conditioning matter.
+4. Controller settings are part of a measurement’s tested scope. Raising gain decreases discrepancy and increases peak loading in all64 matched conditions, and the fixed predictor’s probability/severity estimates fail under these shifts. Shifted groups are single-class, so this is an error/calibration finding, not an AUC-degradation claim.
+
+Limited or inconclusive:
+- Raw arm jerk has near-chance pooled ranking here, but these tests concern gripper loading under a largely fixed arm schedule. They do not establish that jerk is useless for impact hazards or other tasks.
+- Raw gap’s within-command advantage is not uniform. The fast18mm condition has gap AUC0.601 versus jerk0.668 with an inconclusive paired difference;20mm cells have too few positives.
+- The linear family gives mixed incremental results. Do not describe the benefit as independent of learner choice.
+- The gain intervention changes controller response and slightly changes settled alignment. It does not isolate pure controller lag.
+- Assigned perturbations are not always retained exactly after opening/settling. Report achieved geometry and the initial-alignment baseline.
+- Higher AUC and lower Brier/logloss do not establish a calibrated safety threshold or trustworthy individual damage probabilities.
+
+Unsupported:
+Real egg breakage, human injury prediction, safety certification, general superiority of gripper discrepancy, transfer to different objects/controllers, early warning, damage prevention, or causal attribution of a fitted feature’s contribution. The new campaign is not an independent validation of the simulator’s damage model.
+
+Suggested paper direction:
+Organize the evidence around temporal coverage, incremental predictive value, and the conditions under which interpretation changes. The new result revises the earlier “no established improvement over command context” conclusion: measured state now helps a matched nonlinear predictor in the new controlled study, while the raw proxy and the frozen predictor remain controller-dependent. Retain the earlier negative baseline result as a scoped finding, not a universal absence-of-information claim. Do not claim position perturbations alone caused the change, because initialization, command range and learner family also differ between campaigns.

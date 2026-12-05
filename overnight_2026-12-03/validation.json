@@ -1,0 +1,27 @@
+{
+  "n_unique_runs": 928,
+  "n_features": 2784,
+  "finite": true,
+  "calibration_bin_counts_match_all_denominators": true,
+  "training_starts": 24,
+  "test_starts": 16,
+  "primary_test_runs": 320,
+  "test_feedback_counts": {
+    "feedback": 10,
+    "no_feedback": 6
+  },
+  "max_errors": {
+    "health_accounting": 0.0,
+    "damage_formula": 0.0,
+    "gap_mean": 0.0,
+    "jerk": 8.971157150483577e-12
+  },
+  "independent_auc_max_difference": 1.1102230246251565e-16,
+  "same_initialized_state_across_commands": true,
+  "frozen_hashes_unchanged": {
+    "protocol_sha256": "81394999e2f4f976fabcfdabbe562f33d3aae646050a2457aa91a897351a8ffa",
+    "manifest_sha256": "9bcd2f4224539b7c59c7c8957265e9eb105f269b20c47b480e6072d4a5261ddd",
+    "runner_sha256": "91f88e2dc61cd8a341f6b2c402b0d566938e97f56dc577524a8418c8bd5bf318"
+  },
+  "scope": "Integrity check of saved data and primary-test metrics; not an independent simulator replication"
+}

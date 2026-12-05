@@ -1,0 +1,358 @@
+[
+  {
+    "path": "scripts/testbed.py",
+    "source_sha256": "ec04f35f840a95fc0137ecc18e200457fa8bf0b8601a211eea605609676e692f"
+  },
+  {
+    "path": "scripts/simulator_experiments.py",
+    "source_sha256": "8cbbe59934031733035b995296db19768024cb3bd7ce82ae8b80a5db0c05252c"
+  },
+  {
+    "path": "scripts/controlled_study.py",
+    "source_sha256": "edbefaee9cb50c27d35d1c83cc3e40f60d732aae84fc40f5c3326e3d707d9b6d"
+  },
+  {
+    "path": "scripts/validation_study.py",
+    "source_sha256": "fdf0f5989a27cab1b5c6e2ac65ede7e2fe1c552dc76faad5392973452322a36c"
+  },
+  {
+    "path": "scripts/analyze_controlled.py",
+    "source_sha256": "5d7f1075e2760d49f235ec7af9634c716a11a0b0e613c59037286a206cdf8efb"
+  },
+  {
+    "path": "scripts/recorded_analysis.py",
+    "source_sha256": "ecf7715f04cb4f8de23962bc47e648908bf11c7d229c5c6fba43b6802be4d14f"
+  },
+  {
+    "path": "scripts/phase_analysis.py",
+    "source_sha256": "cd63353d81047499c4cdebfbd4a3fe1ea0d694bc6b85d269c040e0d03d8a6c52"
+  },
+  {
+    "path": "scripts/saturation_sensitivity.py",
+    "source_sha256": "1f1b0abdd9b77ff2a6b178d9aa7394476d35ccb5f22ffd1db3456f94bb750a3c"
+  },
+  {
+    "path": "scripts/gripper_loading_analysis.py",
+    "source_sha256": "eaa76e8a38866b5b24789075bc71acbf7b6e43ae1875c15047747da4ab7e10f3"
+  },
+  {
+    "path": "scripts/analyze_validation.py",
+    "source_sha256": "76826686b034341032d86c56f301ad601c820a31166999cd8daed8e60e68c0aa"
+  },
+  {
+    "path": "scripts/verify_data.py",
+    "source_sha256": "3b87d260723ab7fa0464d68c8ec22893d33f0d9ab11049b9acdcbb4065e8b3f6"
+  },
+  {
+    "path": "scripts/reconstruct_success.py",
+    "source_sha256": "1314a3f28d473d10c10cbaee9e42f3c33d04ef35fc9402a2369b42b42f9bbdcb"
+  },
+  {
+    "path": "scripts/damage_decomposition.py",
+    "source_sha256": "be7cbabdd48995672f216d30182ed564a50834e4740d04a8392ee5d211babb4d"
+  },
+  {
+    "path": "scripts/action_replay.py",
+    "source_sha256": "2fdc22999cce238df9116e32bfac9a2243b38ffd25fe44a59dfa268cc096ed7b"
+  },
+  {
+    "path": "scripts/validate_main_study.py",
+    "source_sha256": "c19302990c6db210c1fd903a43ff66d1f68d14d2580766d9fb3e694340682dd2"
+  },
+  {
+    "path": "scripts/validate_gripper_loading.py",
+    "source_sha256": "38a7448d62afff26eb8b472ca9a048689a0c15261cfbbf7a1be06fb5bce3a88a"
+  },
+  {
+    "path": "scripts/validate_validation_study.py",
+    "source_sha256": "ce4ff5ff6a808a474abe918db5b0305d8ae38caddd1b390c45bce084825e264a"
+  },
+  {
+    "path": "scripts/reconstruction_audit.py",
+    "source_sha256": "ee7c632e0918325c086aa449fc6542e81d1645177030fac1833592e62e6e81d8"
+  },
+  {
+    "path": "results/source_manifest.json",
+    "source_sha256": "8c89a8d78b233b77ba528f1086786548d12aa09b0bc2762711aec8b82a46265c"
+  },
+  {
+    "path": "results/data_manifest.json",
+    "source_sha256": "7de5429ec9c5aca0719d5c3ff50389c3708485d9ccbb83a58fc4a606ac66bed4"
+  },
+  {
+    "path": "results/data_verification.json",
+    "source_sha256": "3050f65f9f3e4bdf3cf37c0119d36f248c4c723e69cea7605e4b5a1f9ad8600c"
+  },
+  {
+    "path": "results/episode_checks.json",
+    "source_sha256": "22ae1d09b1f199cfcd7e3ce20d8d91ba7759509bf7c3c15ed9e9f7c84ef151ec"
+  },
+  {
+    "path": "results/reconstructed_success.json",
+    "source_sha256": "42be05f0c3d659d58b2f5babb0e493afa4e827b7725faf3bbf668c046d948602"
+  },
+  {
+    "path": "results/damage_decomposition.json",
+    "source_sha256": "e633b86174e8b0e83c89d0863b65a35ca4ddf57cdc6ef10119b2971d63895210"
+  },
+  {
+    "path": "results/reconstruction_audit.json",
+    "source_sha256": "197ff36b0e44f02824325bb2dd16074eed4373c8024b9c49851c43a74ec71e6e"
+  },
+  {
+    "path": "results/main_study/recorded_analysis.json",
+    "source_sha256": "a94357fe89e9f74197113ef96c1dec0e698e5eb47304ffc8fb0cd49c881e1bb4"
+  },
+  {
+    "path": "results/main_study/phase_analysis.json",
+    "source_sha256": "47dbf7b067a2b22f65cd6221b0dfe9d2f9790b2ea62c1e198e1ca37e6f720fa5"
+  },
+  {
+    "path": "results/main_study/controlled_features.json",
+    "source_sha256": "7704f0298c3671105779b333b4bbc5360a32d3078ed7974eb49a80deaa223177"
+  },
+  {
+    "path": "results/main_study/oof_predictions.json",
+    "source_sha256": "e2d1c01ef8592b89fb11fbc527ea91d46788b33f854f6eb56946e42cf3fad3a2"
+  },
+  {
+    "path": "results/main_study/recorded_exclusions.json",
+    "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "results/main_study/trace_review_final.json",
+    "source_sha256": "34dd99d18e17984e6f6de91bab43d58ce4742ab6ad738fba94a2f7dbd2243514"
+  },
+  {
+    "path": "results/main_study/normalization_common_sample.json",
+    "source_sha256": "2bc60ebcd8ee222b781b4da4c2b0eb5c9aaab764b29a5ca8bf852c4aead71767"
+  },
+  {
+    "path": "results/main_study/phase_exclusions.json",
+    "source_sha256": "1ab67d57096bf57621508f958360a2c548c98fe0d6aa366cf53d691553761853"
+  },
+  {
+    "path": "results/main_study/trace_audit.json",
+    "source_sha256": "2871e4cda7659ea67485339cf0b8c13d340bf5689fadba89083a897d80acc94a"
+  },
+  {
+    "path": "results/main_study/controlled_summary.json",
+    "source_sha256": "e50106f72d9c009febcdb6462e8463a700cca908b514bcaa6d9126c321ea4975"
+  },
+  {
+    "path": "results/main_study/controlled_analysis.json",
+    "source_sha256": "0a1cbdec598050f27eaa9f2aa229ecb322f6fd7c7a78e3375defb5230e9e328a"
+  },
+  {
+    "path": "results/main_study/validation.json",
+    "source_sha256": "3e319e7035a07dc857d19fe7ef4c5ae0071f79a58d8a481c86639d233a1dd632"
+  },
+  {
+    "path": "results/main_study/selection.json",
+    "source_sha256": "36b2cec8a894e78fb4192c9393f18cd077b34bd0c71095805e8b3aa8ed8b39ca"
+  },
+  {
+    "path": "results/main_study/saturation_sensitivity.json",
+    "source_sha256": "80e8895e71b9691af740ec0adf17ff46d14d8f607820868bc55b38d8ea77223c"
+  },
+  {
+    "path": "results/main_study/phase_features.json",
+    "source_sha256": "7b46b663e82ceef6ebb8655a98b75f2cab3f439c1f2e48661e974447fed5524f"
+  },
+  {
+    "path": "results/main_study/phase_boundaries.json",
+    "source_sha256": "d0ece2f3a7b17ad95601ff739aee9a85e3c0e7f42eea02e896124e9f11684fba"
+  },
+  {
+    "path": "results/main_study/recorded_features.json",
+    "source_sha256": "361b71bae00b8d59cf4bcdc12e948e0adf39db6774c31eeacd77135ee8b462f8"
+  },
+  {
+    "path": "results/validation_study/features.json",
+    "source_sha256": "6b9fe486ca46032b2ea8b1d4b701d403c26e05f674f8b48c654cca9965d32c0c"
+  },
+  {
+    "path": "results/validation_study/controlled_summary.json",
+    "source_sha256": "ce2cbdd0119ace0d371b0c0d0bf095b9052099661093332e8cf0d78c1e72d2c3"
+  },
+  {
+    "path": "results/validation_study/validation.json",
+    "source_sha256": "53958c0a81e5255946151c6cdbf3eb0bc32349d2b17d7d53ff6699a29a5abaa4"
+  },
+  {
+    "path": "results/validation_study/selection.json",
+    "source_sha256": "3970fb718612abe59b7274cd4c4d07b3a59c77bb49810aa7d33f5159c6852607"
+  },
+  {
+    "path": "results/validation_study/analysis.json",
+    "source_sha256": "56f99fecb916a35d6998470dc25fe664ff6b5f3a7a2c118c8ae78ae5495daba9"
+  },
+  {
+    "path": "results/validation_study/severity_predictions.json",
+    "source_sha256": "987d1d436251174cbcd66d5086fa285ec28a229e6e039efe048893ae70e322b6"
+  },
+  {
+    "path": "results/gripper_loading/within_moderate.json",
+    "source_sha256": "4143eaf217663f3512dc83f4ae5d2b9d332bf513cfeff62090f5e606fa32ee13"
+  },
+  {
+    "path": "results/gripper_loading/features.json",
+    "source_sha256": "7caad1643bcd8b2999e91550515f965f6d786aa70be1c42428936b4d5dd668ea"
+  },
+  {
+    "path": "results/gripper_loading/validation.json",
+    "source_sha256": "ee9adeda79cddae8e4b5745120caa30de4e5246435d1b38c623220f97a39cda0"
+  },
+  {
+    "path": "results/gripper_loading/analysis.json",
+    "source_sha256": "63602c614c3be2efaac2a8ecfb626c173730f86789536cb5316441454ef9788f"
+  },
+  {
+    "path": "results/gripper_loading/predictions.json",
+    "source_sha256": "a510ae51bbfdeb4e8ddc632e14ccc277d801ef9a763db85e9efb899639a9340e"
+  },
+  {
+    "path": "results/validation_study/demo_28_t0.018_r0.040.json",
+    "source_sha256": "25611bb9ad7911c35a54387dde5c312f1f90b8ac06558ad06374fd85b5f54e8f"
+  },
+  {
+    "path": "results/validation_study/demo_58_t0.018_r0.040.json",
+    "source_sha256": "f2bb19fe38cab9e300940f804915345ae7667fb8f6e098f687045a455f3ceac3"
+  },
+  {
+    "path": "overnight_2026-12-03/protocol.json",
+    "source_sha256": "81394999e2f4f976fabcfdabbe562f33d3aae646050a2457aa91a897351a8ffa"
+  },
+  {
+    "path": "overnight_2026-12-03/manifest.json",
+    "source_sha256": "9bcd2f4224539b7c59c7c8957265e9eb105f269b20c47b480e6072d4a5261ddd"
+  },
+  {
+    "path": "overnight_2026-12-03/FREEZE.json",
+    "source_sha256": "3b3ef72ed0119dbd164def730c5207c4a2d1e4642ab91f8e4e3f6dccd24988d5"
+  },
+  {
+    "path": "overnight_2026-12-03/run_campaign.py",
+    "source_sha256": "91f88e2dc61cd8a341f6b2c402b0d566938e97f56dc577524a8418c8bd5bf318"
+  },
+  {
+    "path": "overnight_2026-12-03/analyze_campaign.py",
+    "source_sha256": "d7e19586a4b6e7ad4e224387076189940cabcb83daa692ea117442ca0845fdec"
+  },
+  {
+    "path": "overnight_2026-12-03/validate_campaign.py",
+    "source_sha256": "568d70aef3695ff4b0546d4d2851be35beac3ad3d9187f877281faf29cde05f0"
+  },
+  {
+    "path": "overnight_2026-12-03/numeric_audit.py",
+    "source_sha256": "933716d5eb2d58269ac0679b1b47ccf3d03de4e06d208cd48aeef665a21c432c"
+  },
+  {
+    "path": "overnight_2026-12-03/gain_diagnostics.py",
+    "source_sha256": "b83045e503b40e7978b4ab0dbe52f1479684c67f4229288ca80ea40822066a37"
+  },
+  {
+    "path": "overnight_2026-12-03/paired_raw_scores.py",
+    "source_sha256": "9eec39dddff535ef433a8ec1a94ee31dd974694dcb49d3207a8e3498c7952c44"
+  },
+  {
+    "path": "overnight_2026-12-03/write_results.py",
+    "source_sha256": "b4309167b3182fc987f1d81794bdc8cbb71f4a112171254e7f419472d3eb4efc"
+  },
+  {
+    "path": "overnight_2026-12-03/RESULTS.txt",
+    "source_sha256": "bd9c84288bb5e7c58c997647b0b454185488886d4336b8ada328c4582af865cd"
+  },
+  {
+    "path": "overnight_2026-12-03/CLAIM_VERDICT.txt",
+    "source_sha256": "c414ce54ad2c5001f4c64147fadd11b5f768d4c7d2ba0f57ecb171443f328e0e"
+  },
+  {
+    "path": "overnight_2026-12-03/features.json",
+    "source_sha256": "330f4495c66e63ed3d7b01d2513f6e5525069b5a3f2d0155396a7e8c3794a1e6"
+  },
+  {
+    "path": "overnight_2026-12-03/geometry_audit.json",
+    "source_sha256": "c7e02f4d409b3db47ba58ce8acc49d6eb0c33900069ecf508e57b8546702d67e"
+  },
+  {
+    "path": "overnight_2026-12-03/run_outcomes.json",
+    "source_sha256": "62676c0f3adfa021ad95b249c2e0ab6b9464d36d23e8b7087fb8dff9bf020417"
+  },
+  {
+    "path": "overnight_2026-12-03/analysis.json",
+    "source_sha256": "1d5b9aa3721374d2f685fa531ac34b8a646b6c66d4b5937eaa692da50958968f"
+  },
+  {
+    "path": "overnight_2026-12-03/predictions.json",
+    "source_sha256": "b350adfd3e9667faf8ed9ed96073aed91952815a09b3a9ee46f1a807851d826b"
+  },
+  {
+    "path": "overnight_2026-12-03/training_cv.json",
+    "source_sha256": "63df9202bc4951504fad6275bcebd7222b0e0e2de9ba74ed5d34c5f709a5f7ba"
+  },
+  {
+    "path": "overnight_2026-12-03/validation.json",
+    "source_sha256": "6a5fbaf93dd40b3723e60b91bc138e8a5db20f66f8bf07ad72758178469f537d"
+  },
+  {
+    "path": "overnight_2026-12-03/numeric_audit.json",
+    "source_sha256": "3d4f8363f42d566ac0b6a56edb9dce62be3db594b00887faf52673aac61ba8c8"
+  },
+  {
+    "path": "overnight_2026-12-03/gain_diagnostics.json",
+    "source_sha256": "d547c423f4d5fe92ddc12955674aa5c7b046352e2102178782942b106d64f174"
+  },
+  {
+    "path": "overnight_2026-12-03/raw_score_comparisons.json",
+    "source_sha256": "1a13bdede1687161a1e75adcb5ae5f972065562f481e4a254c1553ac0e4f90be"
+  },
+  {
+    "path": "overnight_2026-12-03/environment.txt",
+    "source_sha256": "d369a5329dddb47ae12bfca59e7bac1d7ea4d6adbd312bc8a5af9710b1a7ff58"
+  },
+  {
+    "path": "review/additional/command_state_ablation.py",
+    "source_sha256": "3e899fcfab57256c672e830f897f4936697b5fad1ee33d61289caa54f072d015"
+  },
+  {
+    "path": "review/additional/command_state_ablation.json",
+    "source_sha256": "0a2bcdf38d853b4963a072a0cd0d27794f112f5f5732abb2aa983c1a928d5691"
+  },
+  {
+    "path": "review/additional/ablation_predictions.json",
+    "source_sha256": "4fd6c6b86de7c30840e3ea00bdbfe5786297a7aac200e12b2628201339d8c6e8"
+  },
+  {
+    "path": "review/additional/RESULTS.txt",
+    "source_sha256": "1c37c8965ca6357d938940441b5763c26117bd9287eb1c265d2ab3c8f4bae6e4"
+  },
+  {
+    "path": "visual_revision/build_figures.py",
+    "source_sha256": "50f43c91b15703d8f27ca1e433d0b8fa06028caf4fbf75477ff59c0b2f67c139"
+  },
+  {
+    "path": "visual_revision/build_teaser.py",
+    "source_sha256": "3d8ccd237e7c25423b1d8277ecbe1ac5e9fec68baa70b17d39036b4b4650773c"
+  },
+  {
+    "path": "visual_revision/render_task.py",
+    "source_sha256": "1fcd904bda6ec053b0ae16e18d268fa79f3df473ef457284d2b084b3779d36e6"
+  },
+  {
+    "path": "integrated_revision_2026-12-04/build.py",
+    "source_sha256": "2c2c45e5f6155fc0d3223b5afb07b0a7352834350937b9f215494f50ac3c1da8"
+  },
+  {
+    "path": "integrated_revision_2026-12-04/render_task.py",
+    "source_sha256": "470c13144c76f817a8c719bad2ef08af712660b3c7d97ec85afcbece41bae5fd"
+  },
+  {
+    "path": "integrated_revision_2026-12-04/task_image_metadata.json",
+    "source_sha256": "cc246705742c335acf8c52782bb60485f09deca1961cdb602febfad986c6491f"
+  },
+  {
+    "path": "overnight_2026-12-03/summary.json",
+    "source_sha256": "fb10786eb56839bac35d253ff7b197bfe451e916755b0c37f15bbb309ed44902"
+  }
+]

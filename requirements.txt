@@ -1,0 +1,8 @@
+# Python 3.12; CPU-only compact-feature analysis and paper plots.
+numpy==2.2.5
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.6.0
+threadpoolctl==3.8.0
+h5py==3.16.0
+matplotlib==3.11.2

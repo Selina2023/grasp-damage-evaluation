@@ -1,0 +1,324 @@
+{
+  "analysis_status": "Post-hoc exploratory feature ablation; validation outcomes were already known when comparison was selected.",
+  "outcome": "Ramp-plus-hold continuous health loss, original convention",
+  "specification": {
+    "ridge_alpha": 1,
+    "standardization": "training rows only",
+    "intercept_penalized": false,
+    "prediction_clip": [
+      0,
+      100
+    ],
+    "feature_sets": {
+      "commands": [
+        "target",
+        "rate"
+      ],
+      "commands_arm": [
+        "target",
+        "rate",
+        "jerk",
+        "acceleration",
+        "speed",
+        "distance",
+        "duration"
+      ],
+      "commands_arm_state": [
+        "target",
+        "rate",
+        "jerk",
+        "acceleration",
+        "speed",
+        "distance",
+        "duration",
+        "aperture_min",
+        "gap_mean",
+        "gap_integral",
+        "closing"
+      ],
+      "commands_arm_state_load": [
+        "target",
+        "rate",
+        "jerk",
+        "acceleration",
+        "speed",
+        "distance",
+        "duration",
+        "aperture_min",
+        "gap_mean",
+        "gap_integral",
+        "closing",
+        "qs_peak",
+        "qs_integral",
+        "impact_peak"
+      ]
+    }
+  },
+  "validation": {
+    "all": {
+      "n_runs": 96,
+      "n_starts": 12,
+      "positive_runs": 23,
+      "mae": {
+        "commands": 16.248278288781353,
+        "commands_arm": 12.550051406594754,
+        "commands_arm_state": 5.0007030653549664,
+        "commands_arm_state_load": 4.622390369189584,
+        "command_baseline": 3.393696423628499
+      },
+      "paired_comparisons": {
+        "commands_arm_minus_commands_arm_state": {
+          "mae_reduction": 7.549348341239785,
+          "conditional_cluster_ci95": [
+            6.085895196203019,
+            8.764004215878023
+          ]
+        },
+        "commands_minus_commands_arm": {
+          "mae_reduction": 3.698226882186601,
+          "conditional_cluster_ci95": [
+            3.0943209150694706,
+            4.3078383513127765
+          ]
+        },
+        "command_baseline_minus_commands_arm_state": {
+          "mae_reduction": -1.607006641726467,
+          "conditional_cluster_ci95": [
+            -2.2379674290400207,
+            -1.0369109221252575
+          ]
+        },
+        "command_baseline_minus_commands_arm_state_load": {
+          "mae_reduction": -1.2286939455610848,
+          "conditional_cluster_ci95": [
+            -1.8339500113904317,
+            -0.6997684841313578
+          ]
+        }
+      },
+      "bootstrap_draws": 2000,
+      "bootstrap_seed": 2831204
+    },
+    "known": {
+      "n_runs": 48,
+      "n_starts": 12,
+      "positive_runs": 4,
+      "mae": {
+        "commands": 14.59913433775278,
+        "commands_arm": 11.31859209399362,
+        "commands_arm_state": 3.415057086112282,
+        "commands_arm_state_load": 3.1154335241488926,
+        "command_baseline": 0.7823056641011411
+      },
+      "paired_comparisons": {
+        "commands_arm_minus_commands_arm_state": {
+          "mae_reduction": 7.903535007881335,
+          "conditional_cluster_ci95": [
+            7.065758454577071,
+            8.649923204809994
+          ]
+        },
+        "commands_minus_commands_arm": {
+          "mae_reduction": 3.2805422437591587,
+          "conditional_cluster_ci95": [
+            2.744169055093227,
+            3.8091470449147655
+          ]
+        },
+        "command_baseline_minus_commands_arm_state": {
+          "mae_reduction": -2.632751422011142,
+          "conditional_cluster_ci95": [
+            -3.203453125698858,
+            -2.01346220512433
+          ]
+        },
+        "command_baseline_minus_commands_arm_state_load": {
+          "mae_reduction": -2.3331278600477514,
+          "conditional_cluster_ci95": [
+            -2.8136561205973716,
+            -1.8781967882986137
+          ]
+        }
+      },
+      "bootstrap_draws": 2000,
+      "bootstrap_seed": 2831205
+    },
+    "new": {
+      "n_runs": 48,
+      "n_starts": 12,
+      "positive_runs": 19,
+      "mae": {
+        "commands": 17.89742223980993,
+        "commands_arm": 13.781510719195886,
+        "commands_arm_state": 6.586349044597649,
+        "commands_arm_state_load": 6.129347214230275,
+        "command_baseline": 6.005087183155857
+      },
+      "paired_comparisons": {
+        "commands_arm_minus_commands_arm_state": {
+          "mae_reduction": 7.195161674598239,
+          "conditional_cluster_ci95": [
+            4.6103577846590635,
+            9.353261771169597
+          ]
+        },
+        "commands_minus_commands_arm": {
+          "mae_reduction": 4.115911520614044,
+          "conditional_cluster_ci95": [
+            3.348573956243581,
+            4.8319815102426995
+          ]
+        },
+        "command_baseline_minus_commands_arm_state": {
+          "mae_reduction": -0.5812618614417927,
+          "conditional_cluster_ci95": [
+            -1.3325041891293394,
+            0.057932327734844004
+          ]
+        },
+        "command_baseline_minus_commands_arm_state_load": {
+          "mae_reduction": -0.12426003107441848,
+          "conditional_cluster_ci95": [
+            -0.8717535263678556,
+            0.5594871833205345
+          ]
+        }
+      },
+      "bootstrap_draws": 2000,
+      "bootstrap_seed": 2831206
+    }
+  },
+  "original_leave_one_start_out": {
+    "n_runs": 168,
+    "n_starts": 24,
+    "positive_runs": 51,
+    "mae": {
+      "commands": 12.407665181162079,
+      "commands_arm": 9.020480029434966,
+      "commands_arm_state": 2.959165460273145,
+      "commands_arm_state_load": 2.9891541287470837,
+      "command_baseline": 0.7098035091795647
+    },
+    "paired_comparisons": {
+      "commands_arm_minus_commands_arm_state": {
+        "mae_reduction": 6.06131456916182,
+        "conditional_cluster_ci95": [
+          5.748984645216188,
+          6.368645946667441
+        ]
+      },
+      "commands_minus_commands_arm": {
+        "mae_reduction": 3.387185151727113,
+        "conditional_cluster_ci95": [
+          3.160226820611271,
+          3.605650389279988
+        ]
+      },
+      "command_baseline_minus_commands_arm_state": {
+        "mae_reduction": -2.2493619510935807,
+        "conditional_cluster_ci95": [
+          -2.7158102022602124,
+          -1.5790006668015892
+        ]
+      },
+      "command_baseline_minus_commands_arm_state_load": {
+        "mae_reduction": -2.279350619567519,
+        "conditional_cluster_ci95": [
+          -2.715677546918319,
+          -1.6916469512957408
+        ]
+      }
+    },
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 2831203
+  },
+  "original_command_residual_results": {
+    "command_cell_mean": {
+      "mae": 0.7098035091795647,
+      "improvement_vs_command_cell": 0.0,
+      "conditional_cluster_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "command_plus_gripper": {
+      "mae": 0.8615079298019902,
+      "improvement_vs_command_cell": -0.15170442062242545,
+      "conditional_cluster_ci95": [
+        -0.26501075895911036,
+        -0.04679040027959778
+      ]
+    },
+    "command_plus_loading": {
+      "mae": 0.8894879442941962,
+      "improvement_vs_command_cell": -0.1796844351146314,
+      "conditional_cluster_ci95": [
+        -0.3315358245481392,
+        -0.047694400053797124
+      ]
+    }
+  },
+  "verification": {
+    "sha256_inputs": {
+      "VALIDATION_PROTOCOL.md": "05aaad297bcfa5d89b2e95b4d9d7173ea9d60f53ccf178fcd845560b1449e35e",
+      "results/gripper_loading/features.json": "7caad1643bcd8b2999e91550515f965f6d786aa70be1c42428936b4d5dd668ea",
+      "results/gripper_loading/analysis.json": "63602c614c3be2efaac2a8ecfb626c173730f86789536cb5316441454ef9788f",
+      "results/validation_study/features.json": "6b9fe486ca46032b2ea8b1d4b701d403c26e05f674f8b48c654cca9965d32c0c",
+      "results/validation_study/analysis.json": "56f99fecb916a35d6998470dc25fe664ff6b5f3a7a2c118c8ae78ae5495daba9"
+    },
+    "original_bundled_prediction_max_absolute_difference": 8.171241461241152e-14,
+    "new_simulator_runs": 0
+  },
+  "limits": [
+    "Both numerical commands and measured gripper state are available to augmented predictors. Gap features use command values and are not sensor-only.",
+    "A linear target/rate regression is a weaker representation of command context than the condition-mean/interpolation baseline.",
+    "Bootstrap intervals resample whole starting states conditional on already fitted predictions. They do not include retraining uncertainty.",
+    "No causal attribution, early-warning claim, or generalization to other tasks/controllers follows from this ablation."
+  ],
+  "discordant_pair": {
+    "demo_58": {
+      "ramp_steps": 11,
+      "target": 0.018,
+      "rate": 0.04,
+      "phase_statistics": {
+        "ramp_hold": {
+          "n_steps": 31,
+          "duration_s": 1.55,
+          "mean_gap_mm": 14.233365461068994,
+          "loss": 0.0,
+          "peak_qs": 12.763807487699435
+        },
+        "hold": {
+          "n_steps": 20,
+          "duration_s": 1.0,
+          "mean_gap_mm": 17.28609061987423,
+          "loss": 0.0,
+          "peak_qs": 10.159369674905015
+        }
+      },
+      "full_run_lift_success": true
+    },
+    "demo_28": {
+      "ramp_steps": 11,
+      "target": 0.018,
+      "rate": 0.04,
+      "phase_statistics": {
+        "ramp_hold": {
+          "n_steps": 31,
+          "duration_s": 1.55,
+          "mean_gap_mm": 13.153262109703485,
+          "loss": 16.762794144854055,
+          "peak_qs": 17.03330295354755
+        },
+        "hold": {
+          "n_steps": 20,
+          "duration_s": 1.0,
+          "mean_gap_mm": 15.45870993343019,
+          "loss": 16.306364557413502,
+          "peak_qs": 17.03330295354755
+        }
+      },
+      "full_run_lift_success": true
+    }
+  }
+}

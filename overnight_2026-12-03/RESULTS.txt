@@ -1,0 +1,71 @@
+Matched contact-geometry and controller-response follow-up — verified results
+Completed UTC: 2026-12-04T08:27:30.381172+00:00
+
+Design and independence
+928 planned study executions completed without numerical failure:480 training branches from24 starts,320 primary test branches from16 starts, and128 controller-gain branches using the same16 test starts. Sixteen additional numerical pilot executions used two old starts only. Test source demonstrations were previously inspected, but these16 starts were unused in earlier controlled/pilot campaigns. They comprise6 no-feedback and10 feedback recordings. No failed lift was excluded. All condition variants of a parent recording remained together during fitting and uncertainty resampling.
+
+Each branch opens the gripper and settles for0.5s, then resets evaluator caches and health100 before scoring. This initialization differs from the earlier frozen96-run campaign. Targets are18/20mm per finger at10/40mm/s. Assigned positions are centered or shifted±3mm along world x/y. The gain study uses centered positions and0.5x/2x position-actuator gains with equilibrium-preserving bias scaling.
+
+Primary test outcomes
+All320 test executions lift successfully. 223 incur full-run health loss>=1. 134 incur primary ramp-plus-hold loss>=1. These are distinct outcomes. No branch begins hold or lift with zero health in this primary test cohort. Health is a simulator annotation and does not produce physical egg fracture/deletion in this testbed.
+
+Matched nonlinear learner comparison
+All rows below are ExtraTrees models with the same256-tree budget and the same three minimum-leaf candidates, selected by six-fold training-start-grouped CV. The command-only learner reproduces the strong command-cell baseline. All models are fit on the480 training outcomes only. Loading diagnostics are excluded from candidate models. GRIP=[minimum aperture,mean positive aperture discrepancy,discrepancy integral,closing speed]. ARM=[jerk,acceleration,speed,minimum object distance,duration], so ARM also includes proximity/time context. Initial alignment is post-settling world-frame egg-minus-EEF xyz.
+
+Inputs | MAE health points | logloss | AUC | Brier
+trees_command | 6.229434 | 0.278144 | 0.923688 | 0.078351
+trees_command_gripper | 5.170911 | 0.182516 | 0.982447 | 0.049654
+trees_command_arm | 7.618186 | 0.282585 | 0.946999 | 0.080725
+trees_command_arm_gripper | 5.668755 | 0.213332 | 0.978856 | 0.059287
+trees_command_alignment | 7.951117 | 0.297935 | 0.959878 | 0.085916
+trees_command_alignment_gripper | 5.244460 | 0.252733 | 0.976689 | 0.071115
+trees_command_assigned | 6.103603 | 0.300896 | 0.916306 | 0.081944
+trees_command_assigned_gripper | 4.949374 | 0.237661 | 0.965515 | 0.062557
+
+Paired additions of GRIP: positive reductions indicate improvement. Intervals are nominal95% paired whole-start bootstrap intervals,2000 draws of16 test parents, conditional on fitted models. They are not familywise-adjusted and do not include retraining/selection uncertainty.
+trees_command_vs_trees_command_gripper: MAE reduction 1.058523 [0.282100, 2.004169]; logloss reduction 0.095628 [0.031149, 0.182011]; AUC gain 0.058759 [0.019326, 0.106027].
+trees_command_arm_vs_trees_command_arm_gripper: MAE reduction 1.949432 [0.897625, 3.204452]; logloss reduction 0.069252 [0.014859, 0.129931]; AUC gain 0.031857 [0.010283, 0.054559].
+trees_command_alignment_vs_trees_command_alignment_gripper: MAE reduction 2.706656 [1.084174, 4.645009]; logloss reduction 0.045202 [0.002858, 0.099957]; AUC gain 0.016811 [0.002270, 0.034793].
+trees_command_assigned_vs_trees_command_assigned_gripper: MAE reduction 1.154229 [0.385430, 2.072192]; logloss reduction 0.063234 [0.002481, 0.145222]; AUC gain 0.049210 [0.012766, 0.096075].
+
+Interpretation: measured gripper features supply predictive information beyond commands for the tested nonlinear estimator, including when arm/proximity summaries or measured initial alignment are already provided. This supports a conditional, model-specific prediction claim. It does not establish a universal score, a sensor-only metric, causality of individual features, or advance warning. The fixed linear family is mixed: adding GRIP to numerical commands alone has MAE reduction−0.630 [−1.710,0.391] and no established logloss improvement. The claim should not be presented as learner-independent.
+
+Raw scalar ranking is a different result
+all: n=320, positives=134, gap AUC=0.732186, jerk AUC=0.515327, command AUC=0.923688.
+t0.018_r0.01: n=80, positives=67, gap AUC=0.864524, jerk AUC=0.632606, command AUC=0.500000.
+t0.018_r0.04: n=80, positives=66, gap AUC=0.600649, jerk AUC=0.667749, command AUC=0.500000.
+t0.02_r0.01: n=80, positives=0, gap AUC=undefined, jerk AUC=undefined, command AUC=undefined.
+t0.02_r0.04: n=80, positives=1, gap AUC=0.405063, jerk AUC=0.253165, command AUC=0.500000.
+Pooled gap-minus-jerk AUC difference 0.216859 [0.152092, 0.269633]. Gap-minus-command difference -0.191502 [-0.245565, -0.128524].
+The raw mean discrepancy does not outperform command ordering. At18mm/40mm/s, its AUC0.601 is below jerk0.668 in point estimates, with an inconclusive paired difference. The20mm cells have zero or one positive and cannot establish reliable within-command discrimination. Fixed-hold gap AUC is0.962, illustrating phase dependence without replacing the prespecified primary window.
+
+Probability calibration
+Primary command+GRIP Brier score0.049654 improves on command-only0.078351, and logloss also improves. These proper-score improvements do not by themselves establish calibration. The complete reliability bins, counts and observed fractions are in analysis.json. Some moderate-probability bins contain no observed positive cases. All calibration-bin counts were checked against their denominators.
+
+Controller response: unchanged primary-trained predictors
+Gain | phase positives/runs | mean phase loss | mean gap mm | mean peak Q | predicted mean probability | actual fraction
+0.5 | 0/64 | 0.000000 | 12.490162 | 8.229349 | 0.606996 | 0.000000
+1.0 | 28/64 | 6.772741 | 10.583945 | 15.039770 | 0.463373 | 0.437500
+2.0 | 64/64 | 95.193822 | 9.377168 | 28.452847 | 0.379328 | 1.000000
+Across all64 matched start/command conditions, increasing gain0.5→1→2 decreases mean aperture discrepancy and increases peak Q. There are16 parent starts, not64 independent starting states. All64 lower-gain runs lift with zero full-run damage; all64 higher-gain runs lift with full-run damage. Each shifted-gain group has only one outcome class, so AUC is undefined.
+
+Fixed command+GRIP model: gain | MAE | logloss | Brier
+0.5 | 10.174526 | 1.326288 | 0.459095
+1.0 | 5.352025 | 0.226251 | 0.064738
+2.0 | 88.555608 | 4.444563 | 0.563549
+Gain0.5 vs1: MAE increase 4.822501 [3.448614, 6.273205]; logloss increase 1.100038 [0.941197, 1.229866].
+Gain2.0 vs1: MAE increase 83.203583 [77.827333, 88.288655]; logloss increase 4.218313 [3.298814, 5.163458].
+The predictor does not retain severity/probability accuracy under the tested controller shifts. This is not evidence about pure lag: gain changes the closed-loop contact response and slightly changes the settled initial state. Maximum measured initial-alignment changes are0.0475mm at0.5x and0.1306mm at2x. No shifted-gain outcome is used to retrain, recalibrate or select a model.
+
+Initialization and label sensitivity
+train: maximum post-settle penetration 0.1373mm; maximum settling displacement 8.8177mm; maximum deviation of achieved offset from assigned offset 5.6468mm; 16 branches deviate by>1mm.
+test: maximum post-settle penetration 0.1904mm; maximum settling displacement 3.6712mm; maximum deviation of achieved offset from assigned offset 4.3032mm; 20 branches deviate by>1mm.
+The20 test branches with>1mm offset error correspond to five of80 unique parent/offset layouts, each repeated at four commands. These are retained. Use “assigned offsets followed by settling,” not “exact3mm contact displacements.”
+At a five-point primary damage cutoff there are102 positives; raw AUCs are0.506 jerk,0.668 gap,0.867 command. With the alternate impact-time convention and one-point cutoff there are133 positives; AUCs are0.514,0.731,0.928. These descriptive checks preserve the pooled ordering. Full-run test labels are more sensitive:223 original-convention positives versus150 alternative-convention positives.
+
+Checks, artifacts and limits
+Independent integrity checks verify928 unique runs,2784 phase rows, exact health accounting/formula reconstruction, exact gap calculation, jerk agreement within9e-12 and AUC agreement within1.2e-16. The same initialized state is used across all commands of each parent/offset/gain condition. Frozen protocol, selection and execution-source hashes are unchanged.
+NumPy/BLAS emitted arithmetic warnings during linear-model matrix products. A separate audit verified finite coefficients/predictions, explicit-contraction prediction agreement within7.2e-15, Ridge agreement with augmented least squares within7.8e-12, and logistic objective-gradient maxima below8.3e-5. No numerical warning was dismissed without these checks.
+Core files: protocol.json, manifest.json, FREEZE.json, analysis.json, predictions.json, training_cv.json, validation.json, numeric_audit.json, gain_diagnostics.json, raw_score_comparisons.json. Every result has a reproduction script in this directory. runs/ contains actual simulator trajectories and six snapshot states per execution for rendering.
+Collection wall time: 2423.1s including a host suspension. Analysis runtime: 48.2s. No paid or remote compute. New runs are finished; no further campaign is proposed.
+Compared with the earlier studies, this campaign also changes the command range, initialization and prediction family. Differences in model utility between campaigns cannot be attributed solely to the added position perturbations. The experimental scope remains one reduced simulator scene, object and controller family.
