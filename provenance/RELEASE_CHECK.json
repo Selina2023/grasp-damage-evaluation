@@ -1,0 +1,31 @@
+{
+  "checked_utc": "2026-12-04",
+  "analysis_check": {
+    "status": "pass",
+    "model_metric_comparisons": 288,
+    "maximum_absolute_error": 0.0,
+    "runtime_seconds": 54.74757470807526,
+    "scope": "Refit from checked compact features; raw physics not rerun."
+  },
+  "fresh_checkout": "Cloned private GitHub origin; new Python 3.12 virtual environment; no original data or vendor inputs needed for numerical analysis.",
+  "simulator_smoke": {
+    "n": 2,
+    "failures": 0,
+    "runtime_seconds": 3.938812017440796,
+    "source_inputs": "Existing checksum-pinned dataset/vendor inputs reused through ignored symlinks; no fresh bulk download claimed.",
+    "runs": [
+      {
+        "run_id": "demo_0_t0.018_r0.010_o0_g1",
+        "health_max_absolute_difference": 0.0,
+        "lift_success": true
+      },
+      {
+        "run_id": "demo_0_t0.018_r0.010_o1_g1",
+        "health_max_absolute_difference": 0.0,
+        "lift_success": true
+      }
+    ]
+  },
+  "license_scope": "No original demonstration images, raw HDF5, vendor code, or assets redistributed.",
+  "full_physics_rerun": false
+}

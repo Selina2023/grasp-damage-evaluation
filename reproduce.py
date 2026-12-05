@@ -79,6 +79,27 @@ def main():
                     maximum_error = max(maximum_error, delta)
                     assert delta < 1e-7, (scope, model, metric, expected, observed)
                 checked += 1
+    # Also check paired intervals, calibration, cell results, and sensitivity outputs.
+    all_numeric_checks = 0
+    def compare(expected, observed, path='analysis'):
+        nonlocal all_numeric_checks, maximum_error
+        if isinstance(expected, dict):
+            assert expected.keys() == observed.keys(), path
+            for key in expected:
+                if key not in ['created_utc', 'analysis_runtime_s']:
+                    compare(expected[key], observed[key], path + '.' + key)
+        elif isinstance(expected, list):
+            assert len(expected) == len(observed), path
+            for index, (left, right) in enumerate(zip(expected, observed)):
+                compare(left, right, path + f'[{index}]')
+        elif isinstance(expected, (int, float)) and not isinstance(expected, bool):
+            delta = abs(expected - observed)
+            assert delta < 1e-7, (path, expected, observed)
+            maximum_error = max(maximum_error, delta)
+            all_numeric_checks += 1
+        else:
+            assert expected == observed, path
+    compare(original, actual)
     assert actual['outcomes'] == original['outcomes']
     assert actual['training_rows'] == 480
     for name in ['numeric_audit.py', 'gain_diagnostics.py', 'paired_raw_scores.py']:
@@ -87,6 +108,7 @@ def main():
                        stdout=(out / (name + '.log')).open('w'))
     subprocess.run([sys.executable, str(ROOT / 'integrated_revision_2026-12-04/build.py')], check=True)
     result = {'status': 'pass', 'model_metric_comparisons': checked,
+              'all_numeric_comparisons': all_numeric_checks,
               'maximum_absolute_error': maximum_error,
               'runtime_seconds': time.perf_counter() - started,
               'scope': 'Refit from checked compact features; raw physics not rerun.'}
