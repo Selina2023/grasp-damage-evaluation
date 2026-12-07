@@ -51,5 +51,9 @@
   "results/main_study/recorded_features.json": "361b71bae00b8d59cf4bcdc12e948e0adf39db6774c31eeacd77135ee8b462f8",
   "overnight_2026-12-03/run_campaign.py": "91f88e2dc61cd8a341f6b2c402b0d566938e97f56dc577524a8418c8bd5bf318",
   "overnight_2026-12-03/analyze_campaign.py": "d7e19586a4b6e7ad4e224387076189940cabcb83daa692ea117442ca0845fdec",
-  "overnight_2026-12-03/summary.json": "fb10786eb56839bac35d253ff7b197bfe451e916755b0c37f15bbb309ed44902"
+  "overnight_2026-12-03/summary.json": "fb10786eb56839bac35d253ff7b197bfe451e916755b0c37f15bbb309ed44902",
+  "MAIN_STUDY_PROTOCOL.md": "634c5d685aeeea4355f8434aabc5cf0fe67b97d45de5d3b530b0e61add059bd3",
+  "VALIDATION_PROTOCOL.md": "05aaad297bcfa5d89b2e95b4d9d7173ea9d60f53ccf178fcd845560b1449e35e",
+  "ANALYSIS_AMENDMENT.md": "414bce6467a55d374469dfa2c91dc1b33effc500c76b68ddb690a12b29f565b2",
+  "provenance/training_folds.json": "2f99ffb2641a8595ddd3f31d9026dfe744a5bd0a07146f1a3017b26b42d25bff"
 }

@@ -1,4 +1,4 @@
-"""Frozen follow-up analysis. No fitting or score selection on new outcomes."""
+"""Evaluate fixed scores and trained predictors on the 96-run validation set."""
 from phase_analysis import ROOT,measures
 from analyze_controlled import auc
 from gripper_loading_analysis import ARM,GRIP,LOAD

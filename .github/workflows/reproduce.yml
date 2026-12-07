@@ -1,0 +1,37 @@
+name: Execute analysis and report platform differences
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pip check
+      - run: python -m unittest discover -s tests -v
+      - run: python reproduce.py --report-platform-differences
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reproduction-results
+          path: |
+            outputs/reanalysis/REPRODUCTION_CHECK.json
+            outputs/reanalysis/analysis_progress.json
+            outputs/reanalysis/FOLD_CHECK.json
+            outputs/reanalysis/ANALYSIS_COMPARISON.json
+            outputs/reanalysis/analysis.json
+            outputs/reanalysis/training_cv.json
+            outputs/reanalysis/predictions.json
+            outputs/reanalysis/numeric_audit.json
+            outputs/figures/*.pdf

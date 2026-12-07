@@ -1,0 +1,41 @@
+{
+  "source": "Reference macOS arm64 GroupKFold(6) assignments, checked against all archived analysis metrics before export.",
+  "validation_starts_by_fold": [
+    [
+      "demo_21",
+      "demo_32",
+      "demo_48",
+      "demo_8"
+    ],
+    [
+      "demo_23",
+      "demo_35",
+      "demo_51",
+      "demo_6"
+    ],
+    [
+      "demo_11",
+      "demo_26",
+      "demo_37",
+      "demo_53"
+    ],
+    [
+      "demo_13",
+      "demo_29",
+      "demo_40",
+      "demo_56"
+    ],
+    [
+      "demo_16",
+      "demo_3",
+      "demo_43",
+      "demo_59"
+    ],
+    [
+      "demo_0",
+      "demo_18",
+      "demo_30",
+      "demo_45"
+    ]
+  ]
+}

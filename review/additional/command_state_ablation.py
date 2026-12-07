@@ -1,8 +1,8 @@
-"""Post-hoc feature ablation and discordant trace audit, Dec 3 2026.
+"""Post-hoc feature ablation and analysis of two contrasting execution traces.
 
-Only reads completed campaigns. No simulator executions, fitting on validation,
-model/score selection, or changes to the frozen protocol. Run from any directory:
-final_project/.venv/bin/python final_project/review/additional/command_state_ablation.py
+Invoked in an isolated output directory by reproduce_earlier.py. Predictors are
+fit on the exploratory training set; validation outcomes are used only to score
+them. The comparison itself was selected after the validation outcomes were known.
 """
 from pathlib import Path
 import os, json, hashlib

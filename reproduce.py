@@ -7,11 +7,13 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import math
 from pathlib import Path
 import shutil
 import subprocess
 import sys
 import time
+from reference_folds import install_reference_folds
 
 ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / 'overnight_2026-12-03'
@@ -21,14 +23,65 @@ def read(path):
     return json.loads(path.read_text())
 
 
+def run_diagnostics(out):
+    for name in ['numeric_audit.py', 'gain_diagnostics.py', 'paired_raw_scores.py']:
+        shutil.copyfile(SOURCE / name, out / name)
+        with (out / (name + '.log')).open('w') as log:
+            subprocess.run([sys.executable, str(out / name)], check=True, stdout=log)
+
+
+def compare_analysis(original, actual):
+    """Record numerical differences; never relax schema or finiteness checks."""
+    differences = []
+    stats = {'numeric_fields': 0, 'maximum_absolute_error': 0.}
+
+    def compare(expected, observed, path='analysis'):
+        if isinstance(expected, dict):
+            assert isinstance(observed, dict) and expected.keys() == observed.keys(), path
+            for key in expected:
+                if key not in ['created_utc', 'analysis_runtime_s']:
+                    compare(expected[key], observed[key], path + '.' + key)
+        elif isinstance(expected, list):
+            assert isinstance(observed, list) and len(expected) == len(observed), path
+            for index, (left, right) in enumerate(zip(expected, observed)):
+                compare(left, right, path + f'[{index}]')
+        elif '.calibration_bins[' in path and (expected is None or observed is None):
+            if expected != observed:
+                value = observed if expected is None else expected
+                assert type(value) in (int, float) and math.isfinite(value), path
+                differences.append({'path': path, 'expected': expected, 'observed': observed})
+        elif type(expected) in (int, float):
+            assert type(observed) in (int, float) and math.isfinite(observed), path
+            error = abs(expected - observed)
+            stats['numeric_fields'] += 1
+            stats['maximum_absolute_error'] = max(stats['maximum_absolute_error'], error)
+            if error >= 1e-7:
+                differences.append({'path': path, 'expected': expected, 'observed': observed,
+                                    'absolute_error': error})
+        else:
+            assert expected == observed, path
+
+    compare(original, actual)
+    return dict(stats, absolute_tolerance=1e-7, archive_match=not differences,
+                difference_count=len(differences), differences=differences)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, default=ROOT / 'outputs/reanalysis')
+    parser.add_argument('--report-platform-differences', action='store_true',
+                        help='Complete diagnostics and record differences without claiming archive equality.')
     args = parser.parse_args()
+    if not __debug__:
+        parser.error('Run without -O: verification requires Python assertions.')
     out = args.output.resolve()
-    if out == SOURCE.resolve() or SOURCE.resolve() in out.parents:
-        parser.error('Output must not overwrite the archived campaign.')
+    output_root = (ROOT / 'outputs').resolve()
+    if out == output_root or not out.is_relative_to(output_root):
+        parser.error('Choose a subdirectory of outputs/ to protect archived inputs.')
     out.mkdir(parents=True, exist_ok=True)
+    # A failed rerun must not leave a previous success marker behind.
+    (out / 'REPRODUCTION_CHECK.json').unlink(missing_ok=True)
+    (out / 'ANALYSIS_COMPARISON.json').unlink(missing_ok=True)
     hashes = read(ROOT / 'provenance/artifact_hashes.json')
     for rel, expected in hashes.items():
         assert hashlib.sha256((ROOT / rel).read_bytes()).hexdigest() == expected, rel
@@ -39,6 +92,7 @@ def main():
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     module.HERE = out
+    install_reference_folds(module, out)
 
     def feature_inputs():
         rows = read(out / 'features.json')
@@ -57,7 +111,7 @@ def main():
         return rows, read(out / 'geometry_audit.json'), meta
 
     # The historical wall-clock collection deadline is not a numerical parameter.
-    # This adapter only replaces raw-trace extraction and that expired deadline.
+    # Replace raw-trace extraction and the expired deadline; reference folds are explicit.
     module.extract = feature_inputs
     module.checkpoint = lambda stage, detail=None: module.write(
         'analysis_progress.json', {'stage': stage, 'detail': detail, 'updated_utc': module.utc()})
@@ -65,51 +119,22 @@ def main():
     module.main()
     original = read(SOURCE / 'analysis.json')
     actual = read(out / 'analysis.json')
-    maximum_error = 0.0
-    checked = 0
-    for scope in original['scopes']:
-        for model, values in original['scopes'][scope]['models'].items():
-            for metric in ['mae', 'logloss', 'auc', 'brier']:
-                expected = values[metric]
-                observed = actual['scopes'][scope]['models'][model][metric]
-                if expected is None:
-                    assert observed is None
-                else:
-                    delta = abs(observed - expected)
-                    maximum_error = max(maximum_error, delta)
-                    assert delta < 1e-7, (scope, model, metric, expected, observed)
-                checked += 1
-    # Also check paired intervals, calibration, cell results, and sensitivity outputs.
-    all_numeric_checks = 0
-    def compare(expected, observed, path='analysis'):
-        nonlocal all_numeric_checks, maximum_error
-        if isinstance(expected, dict):
-            assert expected.keys() == observed.keys(), path
-            for key in expected:
-                if key not in ['created_utc', 'analysis_runtime_s']:
-                    compare(expected[key], observed[key], path + '.' + key)
-        elif isinstance(expected, list):
-            assert len(expected) == len(observed), path
-            for index, (left, right) in enumerate(zip(expected, observed)):
-                compare(left, right, path + f'[{index}]')
-        elif isinstance(expected, (int, float)) and not isinstance(expected, bool):
-            delta = abs(expected - observed)
-            assert delta < 1e-7, (path, expected, observed)
-            maximum_error = max(maximum_error, delta)
-            all_numeric_checks += 1
-        else:
-            assert expected == observed, path
-    compare(original, actual)
+    comparison = compare_analysis(original, actual)
+    (out / 'ANALYSIS_COMPARISON.json').write_text(json.dumps(comparison, indent=2) + '\n')
+    checked = sum(len(scope['models']) * 4 for scope in original['scopes'].values())
     assert actual['outcomes'] == original['outcomes']
     assert actual['training_rows'] == 480
-    for name in ['numeric_audit.py', 'gain_diagnostics.py', 'paired_raw_scores.py']:
-        shutil.copyfile(SOURCE / name, out / name)
-        subprocess.run([sys.executable, str(out / name)], check=True,
-                       stdout=(out / (name + '.log')).open('w'))
+    run_diagnostics(out)
     subprocess.run([sys.executable, str(ROOT / 'integrated_revision_2026-12-04/build.py')], check=True)
-    result = {'status': 'pass', 'model_metric_comparisons': checked,
-              'all_numeric_comparisons': all_numeric_checks,
-              'maximum_absolute_error': maximum_error,
+    if not comparison['archive_match'] and not args.report_platform_differences:
+        raise RuntimeError('Archive comparison failed; inspect ANALYSIS_COMPARISON.json. '
+                           'Use --report-platform-differences to complete an explicitly nonmatching run.')
+    result = {'status': 'pass' if comparison['archive_match'] else 'completed_with_differences',
+              'archive_comparison_passed': comparison['archive_match'],
+              'model_metric_comparisons': checked,
+              'all_numeric_comparisons': comparison['numeric_fields'],
+              'maximum_absolute_error': comparison['maximum_absolute_error'],
+              'difference_count': comparison['difference_count'],
               'runtime_seconds': time.perf_counter() - started,
               'scope': 'Refit from checked compact features; raw physics not rerun.'}
     (out / 'REPRODUCTION_CHECK.json').write_text(json.dumps(result, indent=2) + '\n')

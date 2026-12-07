@@ -1,10 +1,12 @@
-# Command context, gripper state, and simulated manipulation damage
+# Assessing object damage in robotic grasping
 
-This CS283 empirical study asks what trajectory measures establish about physical safety beyond task completion in a reduced Pick Egg simulation. It audits recorded phase coverage, compares raw arm jerk and gripper command discrepancy against command baselines, and tests whether measured gripper state improves held-out damage estimates under varied initial geometry. The final campaign contains 480 training executions from 24 parent recordings, 320 test executions from 16 other recordings, and 128 controller-gain perturbations. Outcomes are simulator-defined health loss, not observed fracture or human injury. This repository provides study code, compact derived numerical artifacts, frozen selections, and figure builders. It does not contain the manuscript, original demonstrations, images, external simulator assets, or trained model binaries.
+Code and results for a study of trajectory measurements in the simulated Pick Egg task. We compare arm jerk and gripper-state measurements with simulator-defined object damage, test what observations add beyond grasp commands, and change actuator gain to test the limits of the learned relationship.
 
-## Quick reproduction: no simulator or downloads of research data
+The study includes 60 recorded demonstrations, 168 exploratory grasps, 96 validation grasps, and a matched prediction experiment with 480 training, 320 test, and 128 gain-shift executions. Gripper features reduce test severity MAE from 6.229 to 5.171 health points with matched ExtraTrees models. The predictor loses accuracy under actuator-gain changes. Health loss is a simulator annotation; these experiments do not measure physical fracture or validate damage prevention.
 
-Python 3.12, a CPU, and approximately 500 MB for the Python environment are sufficient. The committed artifacts occupy about 10 MB. Run from the repository root:
+## Reproduce the analysis
+
+Requires Python 3.12 and a CPU. No simulator, research-data download, or GPU is needed for this path.
 
 ```bash
 python3.12 -m venv .venv
@@ -13,72 +15,69 @@ python -m pip install -r requirements.txt
 python reproduce.py
 ```
 
-The command verifies archived artifact hashes, checks the 24/16 parent-recording split, refits all predeclared learners using training-only grouped cross-validation, reevaluates the 320 held-out and 128 gain-shift executions, rebuilds whole-parent bootstrap intervals, runs a numerical model audit, and builds four numerical paper figures. It compares 288 reported model/metric entries and all numeric fields in the paired intervals, calibration, per-condition results, and sensitivity analyses against the archived analysis with absolute tolerance `1e-7`. Outputs go to `outputs/reanalysis/` and `outputs/figures/`; archived results remain untouched. Expect roughly 1–3 minutes on a recent Apple Silicon laptop. Cross-platform linear algebra differences may affect the last digits. The figure builder uses Arial when installed and falls back to Matplotlib's bundled DejaVu Sans.
+This refits the models from the included trajectory features, checks the training/test split, recomputes paired confidence intervals, checks numerical stability, and compares results with the archived analysis. It checks 288 model/metric entries and 6,462 numeric fields at absolute tolerance `1e-7`. Four numerical figures are rebuilt from the archived study results. Outputs are written to `outputs/reanalysis/` and `outputs/figures/`.
 
-`outputs/reanalysis/REPRODUCTION_CHECK.json` is written only after all checks pass. This verifies analysis from compact derived features. It does **not** independently recreate those features from raw simulation. Full raw-trace integrity checks were performed for the original campaign and are archived in `overnight_2026-12-03/validation.json`.
+A run that matches the archived values within tolerance writes `outputs/reanalysis/REPRODUCTION_CHECK.json` with `status: pass`. The reference analysis was verified on macOS arm64. Other platforms may produce different fitted trees even with pinned packages and fixed seeds. To finish diagnostics and inspect those differences, run `python reproduce.py --report-platform-differences`. A nonmatching run is labeled `completed_with_differences`, with every discrepancy in `ANALYSIS_COMPARISON.json`; it is not an archive-reproduction pass. Linux CI checks execution and records this distinction. This path verifies the analysis, not the derivation of features from raw simulation. Allow several minutes and roughly 500 MB for the environment. The [validation report](provenance/RELEASE_CHECK.json) records the tested environment and runtimes. A fresh macOS arm64 run regenerated all 1,192 planned simulator executions: the 928-run campaign matched 136,829 archived numeric fields exactly, and the 264 earlier executions passed 65,245 comparisons with the preliminary float32 tolerances described below.
 
-## Main findings and their limits
+## Regenerate simulator executions
 
-- On the new 320-execution test cohort, raw arm jerk had AUC 0.515, raw gripper discrepancy 0.732, and command tightness 0.924 for closure/hold loss of at least one health point.
-- For the predeclared tree learner, adding measured gripper state to commands reduced severity MAE from 6.229 to 5.171 health points. The paired reduction was 1.059, with a 95% interval of [0.282, 2.004] from resampling 16 whole parent recordings. Matched arm-feature and initial-alignment comparisons are in `analysis.json`.
-- State information was useful within the tested controller setting. Under controller-gain changes, the fixed predictor degraded and discrepancy decreased while loading increased. This is not a universal damage score, an early-warning validation, or evidence about human injury.
-- All 320 main test executions met the study lift criterion; 223 accumulated at least one point of full-run loss. Closure/hold loss and full-run loss are distinct outcomes.
-
-Models use complete closure/hold summaries, including observations after damage begins. No prospective prediction claim is made. Confidence intervals condition on fitted models, include all variants of a parent recording together, and do not adjust for multiple comparisons or retraining uncertainty. Assigned offsets undergo settling, so achieved offsets differ. The reduced scene omits unavailable geometry and does not reproduce the full benchmark environment.
-
-## Repository and result map
-
-Paths intentionally preserve the original study's layout below its `final_project` directory.
-
-| Paper component | Inputs / archived result | Executable source |
-|---|---|---|
-| Recorded data audit and phase coverage | `results/episode_checks.json`, `results/main_study/phase_*.json` | `scripts/verify_data.py`, `scripts/phase_analysis.py` (raw data required) |
-| 168-execution exploratory study | `results/main_study/controlled_*.json`, selection | `scripts/controlled_study.py`, `scripts/analyze_controlled.py` |
-| Gripper/loading feature analysis | `results/gripper_loading/` | `scripts/gripper_loading_analysis.py` |
-| Frozen 96-execution validation | `results/validation_study/analysis.json`, features, selection | `scripts/validation_study.py`, `scripts/analyze_validation.py` |
-| Posthoc command/arm/gripper ablation | `review/additional/command_state_ablation.json` | `review/additional/command_state_ablation.py` |
-| 800-execution geometry campaign + 128 gain runs | `overnight_2026-12-03/protocol.json`, `manifest.json`, `FREEZE.json` | `overnight_2026-12-03/run_campaign.py` (historical runner), `rerun_campaign.py` (new output adapter) |
-| Held-out performance table, intervals, calibration | `overnight_2026-12-03/analysis.json`, `predictions.json`, `training_cv.json` | `reproduce.py` calls unchanged `overnight_2026-12-03/analyze_campaign.py` |
-| Gain response and paired differences | `gain_diagnostics.json`, `raw_score_comparisons.json` in that directory | `gain_diagnostics.py`, `paired_raw_scores.py` |
-| Coverage, ranking, paired trace, gain response figures | Derived artifacts above; two own-simulator counterexample traces included | `integrated_revision_2026-12-04/build.py` |
-| Task montage | Recorded `demo_0`, frames 75, 155, 181; metadata included | `integrated_revision_2026-12-04/render_task.py`, then `build.py`; raw data/assets required |
-| Benchmark comparison / decision memo | Literature review and interpretation | No numerical generator; see manuscript references |
-
-`RESULTS.txt` and `CLAIM_VERDICT.txt` document the completed new campaign. `provenance/packaging_sources.json` records hashes of original source files before packaging. Only output routing, optional montage handling, and font portability were changed in the packaged figure builders. The historical runner, protocol, manifest, and analysis source remain byte-identical. `reproduce.py` replaces the expired collection deadline and raw-trace extraction at runtime, using checked archived features, without changing model or evaluation logic.
-
-## Full simulation and recorded-data reproduction (optional)
-
-The compact path above is the tested submission entry point. To regenerate raw physics, obtain the external sources listed in `DATA_AND_LICENSES.md` and use the preparation utility:
+Read [data sources and licenses](DATA_AND_LICENSES.md), then run:
 
 ```bash
 python -m pip install -r requirements-simulator.txt
 python prepare_external.py --download
-python rerun_campaign.py --output outputs/physics --max-runs 2 --hours 1
-# After checking the two-run smoke test, use a new output directory for all 928:
-python rerun_campaign.py --output outputs/full-physics --hours 2
+python rerun_campaign.py --output outputs/smoke --max-runs 2
+python rerun_campaign.py --output outputs/physics --hours 2
+python rerun_campaign.py --analyze-existing outputs/physics
+python compare_reproduction.py campaign outputs/physics
 ```
 
-`prepare_external.py` downloads pinned external archives and demonstrations with SHA-256 verification; inspect the upstream terms before downloading. Downloads require approximately 2.5 GB, with additional extracted storage. This repository does not grant rights to external data. No paid resources or GPU are required. Original collection took about 40 minutes wall time including host suspension; individual executions typically took 1–2 seconds. Full collection is resumable and reports failures rather than replacing starts. The new output protocol changes only the wall-clock deadline. Full regeneration may vary across platform/compiler/MuJoCo versions and was not repeated merely to package the submission.
+The downloader verifies pinned archive and dataset hashes before extraction. It requires about 2.5 GB of downloads plus space for extracted assets and new traces. Numerical simulation runs on a CPU. All 928 conditions must finish without failures before analysis. Reuse the same output directory to resume an interrupted collection; failed conditions are not replaced. Physics may differ across platforms or dependency versions.
 
-After a complete regeneration, `rerun_campaign.py --analyze-existing outputs/full-physics` extracts features from every raw run and uses the same analysis. For raw recorded analyses, run `python scripts/verify_data.py` and then `python scripts/phase_analysis.py`; these scripts write their historical `results/` locations, so use a separate checkout if retaining archived results. The 168- and 96-execution runners likewise target their historical result directories. Do not combine newly generated and archived traces without checking provenance.
+The original wall-clock deadline is replaced for regeneration. Experimental conditions and archived results remain unchanged. The original runner, analysis, manifest, and protocol are retained in `overnight_2026-12-03/`; use the root-level wrappers rather than invoking the historical deadline-bound scripts directly.
 
-Optional task montage after installing simulator dependencies and obtaining data/assets:
+## Earlier experiments and recorded data
+
+The original protocols are included as `MAIN_STUDY_PROTOCOL.md`, `ANALYSIS_AMENDMENT.md`, and `VALIDATION_PROTOCOL.md`. After preparing external inputs, run:
+
+```bash
+python reproduce_earlier.py --output outputs/earlier
+```
+
+This runs the recorded-data audit and temporal analysis, regenerates the 168 exploratory and 96 validation executions, and repeats the sensitivity analyses and post-hoc ablation. Independent integrity checks and comparisons with archived outputs must pass. It copies the historical scripts into a new output directory so their original output paths cannot overwrite archived results. Logs are written under `outputs/earlier/logs/`. Unlike the matched campaign, these older runners do not support resuming; choose a fresh output directory for each run. Comparisons use absolute tolerance `1e-7`, except the preliminary float32 episode audit (`1e-5`) and its correlations (`1e-6`). The report records errors and tolerances per file; all downstream analyses retain the tighter bound.
+
+## Figures and results
+
+| Result | Archived data | Code |
+|---|---|---|
+| Recorded damage and temporal coverage | `results/episode_checks.json`, `results/main_study/phase_analysis.json` | `scripts/verify_data.py`, `scripts/phase_analysis.py` |
+| Exploratory grasp outcomes | `results/main_study/controlled_analysis.json` | `scripts/controlled_study.py`, `scripts/analyze_controlled.py` |
+| Gripper/loading comparisons | `results/gripper_loading/` | `scripts/gripper_loading_analysis.py` |
+| Validation AUC and command-specific results | `results/validation_study/analysis.json` | `scripts/validation_study.py`, `scripts/analyze_validation.py` |
+| Post-hoc feature ablation | `review/additional/command_state_ablation.json` | `review/additional/command_state_ablation.py` |
+| Matched prediction and gain results | `overnight_2026-12-03/analysis.json` | `reproduce.py` or `rerun_campaign.py` |
+| All numerical figures | Sources above and two included simulator traces | `integrated_revision_2026-12-04/build.py` |
+
+Optional task images require external data/assets and a working MuJoCo OpenGL backend:
 
 ```bash
 python integrated_revision_2026-12-04/render_task.py
 python integrated_revision_2026-12-04/build.py
 ```
 
-Headless rendering requires a supported MuJoCo OpenGL backend; numerical analyses do not. Images show recorded simulated poses and stored health annotations, not visible fracture. The numerical figure builder skips the montage when those externally derived images are unavailable.
+Recorded poses are rendered at fixed frames; images do not depict physical fracture. The figure builder skips the montage when rendered images are absent. Fonts fall back to DejaVu Sans if Arial is unavailable.
 
-## Fixed analysis choices
+## Interpretation and reproducibility details
 
-The predeclared protocol contains all features and comparisons. `GRIP` comprises minimum aperture, mean positive aperture discrepancy, its time integral, and closing speed. Commands are target and closure rate. Arm/context features, assigned offsets, and measured initial relative position have separate matched comparisons. Privileged loading is a diagnostic, never an input to the candidate damage models. ExtraTrees uses 256 trees and training-only six-fold `GroupKFold` to select leaf size from `[1,4,12]`, separately for severity and classification. Ridge alpha is 1; logistic C is 1; standardization is fit on training data only. Random seed is 2831204. Each of 2000 bootstrap draws samples whole parent recordings. Older exploratory analyses use their documented seeds and remain labeled exploratory.
+- Damage means at least one health point lost. The primary prediction interval is closure plus hold; full-execution damage is reported separately.
+- Features include observations after damage begins. Results concern retrospective assessment, not early warning.
+- ExtraTrees uses 256 trees, seed 2831204, and six-fold cross-validation grouped by starting state (explicit reference assignments in `provenance/training_folds.json`) to select minimum leaf size from `[1, 4, 12]`. Selection uses training outcomes only. The command-only and augmented models share the search space and folds.
+- Confidence intervals resample whole starting states in 2,000 paired draws. They condition on fitted models and exclude retraining uncertainty. The primary test set has 16 starting states, not 320 independent starts.
+- Gripper features are minimum aperture, mean positive command discrepancy, integrated discrepancy, and closing speed. Loading signals contribute to the simulated damage formula and are excluded from candidate predictors.
+- The reconstructed scene omits unavailable collision geometry. Assigned object offsets can change during settling. This is not a reproduction of the complete benchmark environment.
 
-## Access and licensing
+Exact feature definitions, selections, seeds, and archived checks are in the protocols and JSON files. Frozen protocols retain their original dated scope notes. The manually reviewed trace annotations are archival records, not generated analysis outputs. `provenance/artifact_hashes.json` protects the archived numerical evidence. `provenance/packaging_sources.json` records the original packaging sources. The current verification scope is recorded separately in `provenance/RELEASE_CHECK.json`.
 
-The submission repository is private. A URL alone does not give course staff access; the owner must grant the intended reviewers access or choose a different visibility before submission. No invitations are sent by this code. Study code has not been assigned an open-source license. External dependency licenses and dataset licensing gaps are documented in `DATA_AND_LICENSES.md`; upstream assets and demonstrations are not redistributed.
+## Data and licensing
 
-## Validation record
-
-`provenance/RELEASE_CHECK.json` records the remote-checkout analysis check and a two-execution physics smoke test. The smoke test reused previously downloaded, checksum-pinned external inputs; it is not a claim that the multi-gigabyte download path or all 928 physics runs were rerun during packaging. On the tested host, NumPy/BLAS emitted matrix-product warnings in some linear-model operations. The numerical audit independently checks finite coefficients and predictions against explicit contractions and a separate Ridge least-squares solution. The reported refit matched archived metrics exactly; failures of these checks should be investigated rather than ignored.
+The repository includes study code, derived numerical data, and two simulator-generated traces. It excludes original demonstrations, rendered images, external code/assets, and model binaries. External inputs retain their upstream terms; see [DATA_AND_LICENSES.md](DATA_AND_LICENSES.md). No open-source license has been granted for the study code. Repository visibility does not grant rights to redistribute external data.

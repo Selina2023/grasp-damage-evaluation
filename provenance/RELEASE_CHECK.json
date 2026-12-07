@@ -1,39 +1,147 @@
 {
-  "checked_utc": "2026-12-04",
-  "analysis_check": {
+  "checked_utc": "2026-12-07T19:22:50.520445+00:00",
+  "status": "reference_platform_verified",
+  "environment": {
+    "system": "Darwin",
+    "release": "27.2.0",
+    "machine": "arm64",
+    "python": "3.12.9",
+    "dependencies": "Fresh virtual environment installed from requirements-simulator.txt; pip check passed."
+  },
+  "source_setup": "Fresh clone of private origin; all seven external archives and datasets downloaded and checked against pinned SHA-256 hashes. No cached original simulator inputs used.",
+  "code_manifest_sha256": "389fa39fad7cdfa90a96f727089037c335425791fddf01a7a422f27c40f485aa",
+  "compact_analysis": {
     "status": "pass",
+    "archive_comparison_passed": true,
     "model_metric_comparisons": 288,
     "all_numeric_comparisons": 6462,
     "maximum_absolute_error": 0.0,
-    "runtime_seconds": 43.97568712499924,
+    "difference_count": 0,
+    "runtime_seconds": 44.030567792011425,
     "scope": "Refit from checked compact features; raw physics not rerun."
   },
-  "fresh_checkout": "Cloned private GitHub origin; new Python 3.12 virtual environment; no original data or vendor inputs needed for numerical analysis.",
-  "simulator_smoke": {
-    "n": 2,
+  "full_physics": {
+    "completed": 928,
     "failures": 0,
-    "runtime_seconds": 3.938812017440796,
-    "source_inputs": "Existing checksum-pinned dataset/vendor inputs reused through ignored symlinks; no fresh bulk download claimed.",
-    "runs": [
-      {
-        "run_id": "demo_0_t0.018_r0.010_o0_g1",
-        "health_max_absolute_difference": 0.0,
-        "lift_success": true
+    "runtime_seconds": 1273.8638410568237,
+    "resume_checked": "Ran two conditions, then resumed the same directory to all 928.",
+    "archive_comparison": {
+      "status": "pass",
+      "files": 9,
+      "numeric_fields": 136829,
+      "maximum_absolute_error": 0.0,
+      "default_absolute_tolerance": 1e-07,
+      "ignored_metadata_fields": [
+        "analysis_runtime_s",
+        "created_utc",
+        "manifest_sha256",
+        "protocol_sha256",
+        "runtime_s",
+        "started_utc",
+        "updated_utc"
+      ]
+    },
+    "independent_validation": {
+      "n_unique_runs": 928,
+      "n_features": 2784,
+      "finite": true,
+      "calibration_bin_counts_match_all_denominators": true,
+      "training_starts": 24,
+      "test_starts": 16,
+      "primary_test_runs": 320,
+      "test_feedback_counts": {
+        "feedback": 10,
+        "no_feedback": 6
       },
-      {
-        "run_id": "demo_0_t0.018_r0.010_o1_g1",
-        "health_max_absolute_difference": 0.0,
-        "lift_success": true
+      "max_errors": {
+        "health_accounting": 0.0,
+        "damage_formula": 0.0,
+        "gap_mean": 0.0,
+        "jerk": 8.971157150483577e-12
+      },
+      "independent_auc_max_difference": 1.1102230246251565e-16,
+      "same_initialized_state_across_commands": true,
+      "frozen_hashes_unchanged": {
+        "protocol_sha256": "c203616a709c4b3b54e7d2c1e18cbf30fe30a5c093a908a48b62500d13da68bd",
+        "manifest_sha256": "82d0c5d60c05a0752a168e220c942c9743f485af9d2ae161ea040b9a4477c660",
+        "runner_sha256": "91f88e2dc61cd8a341f6b2c402b0d566938e97f56dc577524a8418c8bd5bf318"
+      },
+      "scope": "Integrity check of saved data and primary-test metrics; not an independent simulator replication"
+    }
+  },
+  "earlier_studies": {
+    "recorded_episodes": 60,
+    "simulator_executions": 264,
+    "wrapper_check": {
+      "status": "pass",
+      "steps": [
+        "verify_data.py",
+        "recorded_analysis.py",
+        "phase_analysis.py",
+        "controlled_study.py",
+        "analyze_controlled.py",
+        "gripper_loading_analysis.py",
+        "validation_study.py",
+        "analyze_validation.py",
+        "normalization_common_sample.py",
+        "validate_main_study.py",
+        "validate_gripper_loading.py",
+        "validate_validation_study.py",
+        "damage_decomposition.py",
+        "reconstruct_success.py",
+        "reconstruction_audit.py",
+        "saturation_sensitivity.py"
+      ],
+      "runtime_seconds": 320.91500412498135,
+      "scope": "Recorded-data analysis, 264 simulator executions, integrity checks, and archive comparison."
+    },
+    "archive_comparison": {
+      "status": "pass",
+      "files": 36,
+      "numeric_fields": 65245,
+      "maximum_absolute_error": 8.58306884765625e-06,
+      "default_absolute_tolerance": 1e-07,
+      "ignored_metadata_fields": [
+        "analysis_runtime_s",
+        "created_utc",
+        "runtime_s",
+        "started_utc",
+        "updated_utc"
+      ]
+    },
+    "float32_audit": {
+      "scope": "All four preliminary percentile fields for each recorded episode; interpolate identical float32 input arrays in float64.",
+      "percentiles_checked": 240,
+      "maximum_absolute_errors": {
+        "archived_vs_float64_interpolation": 9.53674327064391e-07,
+        "regenerated_vs_float64_interpolation": 8.344650236580264e-06
       }
+    }
+  },
+  "regression_tests": {
+    "passed": 15,
+    "command": "python -m unittest discover -s tests -v"
+  },
+  "figures": {
+    "numerical_plots": 4,
+    "task_montage": true,
+    "renderer": "Verified with access to macOS graphics; headless numerical simulation does not need it."
+  },
+  "platform_limits": {
+    "strict_reference_platform": "macOS arm64",
+    "initial_linux_findings": "Native grouped cross-validation changed two supplementary hyperparameter selections. Reference folds are now explicit and preserve all archived results on the reference platform. Fitted trees may still vary across platforms.",
+    "updated_linux_check": "queued; not counted as a passed reproduction",
+    "comparison_mode": "Default requires archive agreement at 1e-7. --report-platform-differences runs diagnostics and records mismatches with status completed_with_differences; it does not claim archive equality."
+  },
+  "archive_integrity": {
+    "original_protected_files": 53,
+    "original_hashes_unchanged": true,
+    "additional_protected_files": [
+      "MAIN_STUDY_PROTOCOL.md",
+      "VALIDATION_PROTOCOL.md",
+      "ANALYSIS_AMENDMENT.md",
+      "provenance/training_folds.json"
     ]
   },
-  "license_scope": "No original demonstration images, raw HDF5, vendor code, or assets redistributed.",
-  "full_physics_rerun": false,
-  "tested_code_commit": "e12ec83",
-  "figures": "Four numerical plots rebuilt; gain and ranking figures visually inspected.",
-  "privacy_scan": {
-    "tracked_files": 100,
-    "bytes": 9915479,
-    "findings": 0
-  }
+  "redistribution_scope": "Original demonstrations, images, vendor code/assets, and fitted-model binaries remain excluded."
 }
