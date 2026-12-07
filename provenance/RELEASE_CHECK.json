@@ -143,5 +143,13 @@
       "provenance/training_folds.json"
     ]
   },
-  "redistribution_scope": "Original demonstrations, images, vendor code/assets, and fitted-model binaries remain excluded."
+  "redistribution_scope": "Original demonstrations, images, vendor code/assets, and fitted-model binaries remain excluded.",
+  "privacy_scan": {
+    "scope": "Current reachable local Git history, including fetched remote branches; heuristic token/email/path checks, not a guarantee about remote caches.",
+    "blobs_scanned": 126,
+    "findings": [],
+    "tracked_files": 106,
+    "excluded_external_inputs_tracked": [],
+    "reachable_commit_identities_use_github_noreply": true
+  }
 }
